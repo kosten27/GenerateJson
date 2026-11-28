@@ -50,7 +50,7 @@ fun main() {
                         val pdrHintModel = PopulatedPdrHintModel(
                             id = id,
                             pdrId = pdrIdWithPrefix,
-                            value = paragraph_1_10.removePrefix(pdrId)
+                            value = paragraph_1_10
                                 .trim().replaceFirstChar { it.uppercase() }
                                 .trimEnd().let {
                                     if (it.endsWith(";")) it.dropLast(1) + "." else it
@@ -168,7 +168,7 @@ fun main() {
                 val pdrHintModel = PopulatedPdrHintModel(
                     id = id,
                     pdrId = formattedPdrId,
-                    value = paragraph.removePrefix(pdrId).trim()
+                    value = paragraph.trim()
                 )
                 pdrHintModelList.add(pdrHintModel)
             }
