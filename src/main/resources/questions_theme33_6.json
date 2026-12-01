@@ -32,6 +32,13 @@
         "text": "Знак 4.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "203ae575-87e2-415a-b757-a0cd7d692134",
+        "trafficRuleSectionId": "cc6cb318-3537-495e-b371-f6bbcfd2fcf9",
+        "position": 1
+      }
     ]
   },
   {
@@ -60,6 +67,13 @@
         "position": 3,
         "text": "Автозаправні та електрозарядні станції.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "6a66ee35-7785-4429-bdbb-6c62da5553d8",
+        "trafficRuleSectionId": "6ba6eff0-5a25-4cbb-926b-7b9ac2acc58f",
+        "position": 1
       }
     ]
   },
@@ -90,6 +104,13 @@
         "text": "Автозаправні та електрозарядні станції.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "67bb7e84-e617-47a5-9937-28c031a020cd",
+        "trafficRuleSectionId": "94c6afb7-0c22-408f-b313-1e7679a96232",
+        "position": 1
+      }
     ]
   },
   {
@@ -119,6 +140,13 @@
         "text": "Про місце розташування відділення зв'язку.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "4e684b54-e402-41ba-b138-b73a6625f189",
+        "trafficRuleSectionId": "77c560a0-87b2-4cac-8edc-73e5d9372f03",
+        "position": 1
+      }
     ]
   },
   {
@@ -147,6 +175,13 @@
         "position": 3,
         "text": "Про місце розташування автозаправної станції одного виду пального.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "6ffb9b5a-c66e-41ac-977d-41584a1165e8",
+        "trafficRuleSectionId": "6bfa4c16-c37b-4588-8626-e9c1bb25124a",
+        "position": 1
       }
     ]
   }

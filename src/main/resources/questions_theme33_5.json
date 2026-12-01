@@ -32,6 +32,13 @@
         "text": "Початок ділянки дороги, рух на якій дозволено тільки механічним транспортним засобам.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "e79cf876-e796-4d03-9618-776ed645d5f7",
+        "trafficRuleSectionId": "a94ea473-afbd-4f46-8723-284e46204817",
+        "position": 1
+      }
     ]
   },
   {
@@ -73,6 +80,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "336bc95b-d26e-450a-bc9e-5b30ed0c9b8b",
+        "trafficRuleSectionId": "a94ea473-afbd-4f46-8723-284e46204817",
+        "position": 1
+      }
     ]
   },
   {
@@ -108,6 +122,13 @@
         "text": "Кінець дії вимог, що стосуються руху в населених пунктах.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "eaee3328-7d54-4163-affa-a6b2bb0ce24e",
+        "trafficRuleSectionId": "1e5c43f6-6bdf-43a7-8173-9178ff496f2e",
+        "position": 1
+      }
     ]
   },
   {
@@ -130,6 +151,13 @@
         "position": 2,
         "text": "Дозволено.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "a0046ca9-f6a3-48ac-97c1-cdab4c84d0e1",
+        "trafficRuleSectionId": "cf6a364d-58cc-416b-bfd7-25e23dde54f0",
+        "position": 1
       }
     ]
   },
@@ -159,6 +187,13 @@
         "position": 3,
         "text": "Дорога або відокремлена проїзна частина, по якій рух транспортних засобів по всій ширині здійснюється лише в одному напрямку.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "f0c79311-2a46-4181-9f52-d033c5a1778a",
+        "trafficRuleSectionId": "cf6a364d-58cc-416b-bfd7-25e23dde54f0",
+        "position": 1
       }
     ]
   },
@@ -201,6 +236,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "d7416570-b33b-471a-b855-953a2771a708",
+        "trafficRuleSectionId": "cf6a364d-58cc-416b-bfd7-25e23dde54f0",
+        "position": 1
+      }
     ]
   },
   {
@@ -241,6 +283,13 @@
         "position": 5,
         "text": "Відповіді 1, 2 і 3.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "827f92fd-9060-4652-9016-f79c538effbf",
+        "trafficRuleSectionId": "f4c9fb93-1453-4729-b5fc-ab05ff59bf88",
+        "position": 1
       }
     ]
   },
@@ -283,6 +332,13 @@
         "text": "Знак 5.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "f404cdcf-37dc-4f74-93a8-241e5d6e7f9b",
+        "trafficRuleSectionId": "7f7ee84f-4241-46cb-a4af-3bcd8a3024c2",
+        "position": 1
+      }
     ]
   },
   {
@@ -318,6 +374,13 @@
         "text": "Кінець дороги або відокремленої проїзної частини, по всій ширині якої рух транспортних засобів здійснюється тільки в одному напрямку.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "2174c2f4-bf94-4433-b0d2-9b8f6f05e420",
+        "trafficRuleSectionId": "7f7ee84f-4241-46cb-a4af-3bcd8a3024c2",
+        "position": 1
+      }
     ]
   },
   {
@@ -352,6 +415,13 @@
         "position": 4,
         "text": "Початок окремої смуги для руху маршрутних транспортних засобів.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "0688decf-3763-4c72-99ae-856ee461cfea",
+        "trafficRuleSectionId": "2c8b611a-f1fc-4086-b2dc-ca483e51a416",
+        "position": 1
       }
     ]
   },
@@ -394,6 +464,13 @@
         "text": "Знак 5.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "63585afb-1e28-411c-90c5-79597b58b002",
+        "trafficRuleSectionId": "2c8b611a-f1fc-4086-b2dc-ca483e51a416",
+        "position": 1
+      }
     ]
   },
   {
@@ -435,6 +512,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "4aba0f03-9934-4731-be29-4578a09008de",
+        "trafficRuleSectionId": "7de5ad87-07c8-4d44-89b5-7f69a2322720",
+        "position": 1
+      }
     ]
   },
   {
@@ -470,6 +554,13 @@
         "text": "На виїзд на дорогу з реверсивним рухом.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "1e349fb3-15fe-456b-a7ff-bdc6f4ab9a5e",
+        "trafficRuleSectionId": "adec6b63-7cff-4086-8c10-bc1d659d3b44",
+        "position": 1
+      }
     ]
   },
   {
@@ -498,6 +589,13 @@
         "position": 3,
         "text": "Обидва варіанти правильні.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "eacecc94-fc63-4501-999c-e37582f6da2b",
+        "trafficRuleSectionId": "1aeee399-661d-4e81-98ac-92a39c4a8761",
+        "position": 1
       }
     ]
   },
@@ -534,6 +632,13 @@
         "text": "Знаки 1, 2 і 3.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "6715a42c-5f8e-4a2a-9893-2d46f1617bc4",
+        "trafficRuleSectionId": "1aeee399-661d-4e81-98ac-92a39c4a8761",
+        "position": 1
+      }
     ]
   },
   {
@@ -563,6 +668,13 @@
         "text": "Дозволений напрямок руху по смузі, над якою його встановлено.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "f1bcc04e-5b82-46a4-ab9c-0e16b2eff3c0",
+        "trafficRuleSectionId": "dee2695a-2f00-4898-824e-48809ef5227e",
+        "position": 1
+      }
     ]
   },
   {
@@ -591,6 +703,13 @@
         "position": 3,
         "text": "Те, що смуга використовується для руху тільки певних видів транспортних засобів у зазначених напрямках.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "39d36d8f-2dae-4ef3-9791-343bf3e4111a",
+        "trafficRuleSectionId": "447ffda3-4fdc-4b5a-8c46-3be9333db49d",
+        "position": 1
       }
     ]
   },
@@ -633,6 +752,13 @@
         "text": "Знак 5.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "1bb85149-482b-41a8-a07a-f2fc5097839f",
+        "trafficRuleSectionId": "8e6717f0-d517-436e-91df-90c1bd0713ea",
+        "position": 1
+      }
     ]
   },
   {
@@ -673,6 +799,13 @@
         "position": 5,
         "text": "Відповіді 2 і 3.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "d22f4d1f-258c-4594-a368-0b87fd320b8c",
+        "trafficRuleSectionId": "e9d0290c-f146-4b4b-93d6-ad85a41325ba",
+        "position": 1
       }
     ]
   },
@@ -715,6 +848,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "9d86ef40-85f4-4ffa-a780-2e8e5e7a30e4",
+        "trafficRuleSectionId": "e9d0290c-f146-4b4b-93d6-ad85a41325ba",
+        "position": 1
+      }
     ]
   },
   {
@@ -744,6 +884,13 @@
         "text": "Дозволено тільки в обидва проїзди.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "3e356393-6d35-4621-84c6-5783985d0d02",
+        "trafficRuleSectionId": "e43a2c18-1002-4ce1-b812-8c9475181e11",
+        "position": 1
+      }
     ]
   },
   {
@@ -766,6 +913,13 @@
         "position": 2,
         "text": "Заборонено.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "2ce30f69-1647-43f9-a871-c20da1786582",
+        "trafficRuleSectionId": "e43a2c18-1002-4ce1-b812-8c9475181e11",
+        "position": 1
       }
     ]
   },
@@ -802,6 +956,13 @@
         "text": "Прямо або ліворуч.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "e8506d91-fa7c-4889-8f93-59ceca52cd7b",
+        "trafficRuleSectionId": "e43a2c18-1002-4ce1-b812-8c9475181e11",
+        "position": 1
+      }
     ]
   },
   {
@@ -830,6 +991,13 @@
         "position": 3,
         "text": "Напрямок руху на дорозі, що перетинається, якщо на ній організовано односторонній рух.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "511127c8-242b-416e-8ec1-58804da51547",
+        "trafficRuleSectionId": "e43a2c18-1002-4ce1-b812-8c9475181e11",
+        "position": 1
       }
     ]
   },
@@ -860,6 +1028,13 @@
         "text": "Дорогу, на якій по спеціально відведеній смузі здійснюється рух транспортних засобів за встановленим маршрутом, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів) та велосипедистів.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "58277ff4-3228-4619-86ce-848134afa7a3",
+        "trafficRuleSectionId": "b88fcb70-e44d-4290-8cd2-dab3a784f77f",
+        "position": 1
+      }
     ]
   },
   {
@@ -888,6 +1063,13 @@
         "position": 3,
         "text": "Кінець дороги, на якій рух транспортних засобів здійснюється по двох зустрічних смугах.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "c0795a64-ebcd-4510-bf8e-691f4266a664",
+        "trafficRuleSectionId": "b72d1d8b-0712-483e-aff1-eaa07b19533b",
+        "position": 1
       }
     ]
   },
@@ -930,6 +1112,13 @@
         "text": "У будь-якому з напрямків.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "d0514d65-1f29-4f58-8004-0e2f32e7b6e7",
+        "trafficRuleSectionId": "6214f4ef-5011-41d6-89c6-8adce076af57",
+        "position": 1
+      }
     ]
   },
   {
@@ -971,6 +1160,13 @@
         "text": "У будь-якому з напрямків.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "1a630d55-6814-49aa-8f38-a388b9a0e83d",
+        "trafficRuleSectionId": "6214f4ef-5011-41d6-89c6-8adce076af57",
+        "position": 1
+      }
     ]
   },
   {
@@ -1005,6 +1201,13 @@
         "position": 4,
         "text": "Відповіді 1 і 2.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "b3139566-b32c-4932-9dd7-9681edbafa15",
+        "trafficRuleSectionId": "694f300d-595c-4dc3-a84e-8546c2d947b3",
+        "position": 1
       }
     ]
   },
@@ -1041,6 +1244,13 @@
         "text": "Знак 4.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "3b218a3c-6e12-421c-9cb2-2ec25b8b5bca",
+        "trafficRuleSectionId": "945c0eef-e095-4d07-9f1e-97e55c2cb0ea",
+        "position": 1
+      }
     ]
   },
   {
@@ -1076,6 +1286,13 @@
         "text": "Відповіді 1 і 2.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "768a0188-d8df-4ca8-b86e-fc4f1f0396c7",
+        "trafficRuleSectionId": "06724ff3-b8ee-4638-a418-371a218c5397",
+        "position": 1
+      }
     ]
   },
   {
@@ -1105,6 +1322,13 @@
         "text": "Обидві відповіді правильні.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "9899bb16-59f3-4802-8044-f933326ea14a",
+        "trafficRuleSectionId": "1bee5787-d1cc-4410-a1b4-931c9a924109",
+        "position": 1
+      }
     ]
   },
   {
@@ -1133,6 +1357,13 @@
         "position": 3,
         "text": "Про наближення до місця фіксації швидкості руху.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "782ca766-53a8-4993-b227-d16ed91c0759",
+        "trafficRuleSectionId": "e24d2720-17fb-4088-b6eb-dc688323345b",
+        "position": 1
       }
     ]
   },
@@ -1169,6 +1400,18 @@
         "text": "Інформують про рух по одній смузі.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "8207ba46-5727-4999-a7fa-ac3a82496074",
+        "trafficRuleSectionId": "cf6a364d-58cc-416b-bfd7-25e23dde54f0",
+        "position": 1
+      },
+      {
+        "id": "40e21aac-b662-4ba0-ba69-cbad149dcde9",
+        "trafficRuleSectionId": "e43a2c18-1002-4ce1-b812-8c9475181e11",
+        "position": 2
+      }
     ]
   },
   {
@@ -1203,6 +1446,18 @@
         "position": 4,
         "text": "Забороняють поворот праворуч.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "2219effa-2400-48e4-bffc-1de7e1e21e68",
+        "trafficRuleSectionId": "cbef4fc1-8094-431b-80e2-39625789f163",
+        "position": 1
+      },
+      {
+        "id": "53cc9bee-a27d-4af8-8eda-c07b2af453b2",
+        "trafficRuleSectionId": "4745fabc-a13c-47f5-bcf2-ec2839939f2c",
+        "position": 2
       }
     ]
   },
@@ -1239,6 +1494,18 @@
         "text": "Інформують про дорогу з одностороннім рухом.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "d9203f1b-0752-415f-9505-ddf94306cfbb",
+        "trafficRuleSectionId": "b88fcb70-e44d-4290-8cd2-dab3a784f77f",
+        "position": 1
+      },
+      {
+        "id": "26bb9011-7ac2-483c-b2cd-e85930ef7ca5",
+        "trafficRuleSectionId": "e9d0290c-f146-4b4b-93d6-ad85a41325ba",
+        "position": 2
+      }
     ]
   },
   {
@@ -1273,6 +1540,18 @@
         "position": 4,
         "text": "Вказують дозволений рух по смугах.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "2a826a80-dab7-4a90-874a-9f236215a739",
+        "trafficRuleSectionId": "1aeee399-661d-4e81-98ac-92a39c4a8761",
+        "position": 1
+      },
+      {
+        "id": "0bed7deb-c1bb-4413-b79d-76b9f694b5cf",
+        "trafficRuleSectionId": "2b8acf98-4409-45d5-96d7-e070e7b36824",
+        "position": 2
       }
     ]
   },
@@ -1315,6 +1594,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "a7949e08-5c8a-4813-a62e-4288b12e0655",
+        "trafficRuleSectionId": "d76db5b6-9806-4fec-a977-328fd8410ea5",
+        "position": 1
+      }
     ]
   },
   {
@@ -1343,6 +1629,13 @@
         "position": 3,
         "text": "Про наявність смуги призначеної для руху транспортних засобів, що рухаються за встановленими маршрутами.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "1b1be8c0-bc34-4ef3-9e0d-f522ba2206b2",
+        "trafficRuleSectionId": "be60474c-a011-4cc5-b813-b3641882481a",
+        "position": 1
       }
     ]
   },
@@ -1373,6 +1666,13 @@
         "text": "Дороги, рух по яких заборонено.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "e7676f57-b5bc-4b48-b9ff-55a082a9afbb",
+        "trafficRuleSectionId": "b46dbcd6-ff56-40f1-a201-5544b7a0ec71",
+        "position": 1
+      }
     ]
   },
   {
@@ -1395,6 +1695,13 @@
         "position": 2,
         "text": "Повинні.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "5e3380ba-b58e-41d1-a0e7-68f32e0b58d5",
+        "trafficRuleSectionId": "b46dbcd6-ff56-40f1-a201-5544b7a0ec71",
+        "position": 1
       }
     ]
   },
@@ -1437,6 +1744,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "031af855-6ba4-4339-9b6c-dc9bca5080b3",
+        "trafficRuleSectionId": "10f87136-dfce-4166-aca7-4b98f5c2485d",
+        "position": 1
+      }
     ]
   },
   {
@@ -1459,6 +1773,13 @@
         "position": 2,
         "text": "Зазначення обмеження максимальної швидкості на даній ділянці дороги.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "56d697bb-14c4-47f2-bf62-cd52de04b56b",
+        "trafficRuleSectionId": "10f87136-dfce-4166-aca7-4b98f5c2485d",
+        "position": 1
       }
     ]
   },
@@ -1501,6 +1822,13 @@
         "text": "Знак 5.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "c0ad9957-7c71-4b48-9951-ad346e8c9d32",
+        "trafficRuleSectionId": "ba6a5fc7-9f43-4cf8-ad70-8a0f700ba89b",
+        "position": 1
+      }
     ]
   },
   {
@@ -1535,6 +1863,13 @@
         "position": 4,
         "text": "Відповіді 1 і 3.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "4055e487-8b4b-477a-9181-97b851452896",
+        "trafficRuleSectionId": "ba6a5fc7-9f43-4cf8-ad70-8a0f700ba89b",
+        "position": 1
       }
     ]
   },
@@ -1577,6 +1912,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "6c47e954-0f51-487b-9b10-378e39035cd0",
+        "trafficRuleSectionId": "3058cd81-e2c8-48cb-a645-c9213cae09e0",
+        "position": 1
+      }
     ]
   },
   {
@@ -1612,6 +1954,13 @@
         "text": "Відповіді 1 і 3.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "0dc5ac3a-4e4e-4c10-bc83-19b9fc84a5fd",
+        "trafficRuleSectionId": "f43b4aff-a4fa-4797-8f72-7920af290390",
+        "position": 1
+      }
     ]
   },
   {
@@ -1634,6 +1983,13 @@
         "position": 2,
         "text": "Заборонено.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "4a0642aa-4e46-4da0-b287-207c60acb55a",
+        "trafficRuleSectionId": "b46dbcd6-ff56-40f1-a201-5544b7a0ec71",
+        "position": 1
       }
     ]
   },
@@ -1670,6 +2026,13 @@
         "text": "Відповіді 1 і 2.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "135aa091-862c-464d-923c-d05b0e4d1e5c",
+        "trafficRuleSectionId": "b86eacd9-d73b-43db-9a26-50ed6dbbfa47",
+        "position": 1
+      }
     ]
   },
   {
@@ -1698,6 +2061,13 @@
         "position": 3,
         "text": "Зону за довжиною для розвороту транспортних засобів; поворот ліворуч у такому місці заборонено.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "b0dada69-bae2-484a-b14a-796e45541935",
+        "trafficRuleSectionId": "62168f07-b79d-4338-bad1-3e3c3c3ecfdd",
+        "position": 1
       }
     ]
   },
@@ -1728,6 +2098,13 @@
         "text": "Відповіді 1 і 2.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "fc9ab934-f072-45b6-8922-3ad7f3d5cd7e",
+        "trafficRuleSectionId": "aabb6d06-321c-4a00-8a31-174061ba7193",
+        "position": 1
+      }
     ]
   },
   {
@@ -1756,6 +2133,13 @@
         "position": 3,
         "text": "Про закінчення додаткової смуги або смуги розгону справа.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "c1f471ab-b790-4f33-bcb2-b52cb2bae3e8",
+        "trafficRuleSectionId": "a82e6e82-1d72-444a-98bb-40f96f227837",
+        "position": 1
       }
     ]
   },
@@ -1791,6 +2175,13 @@
         "position": 4,
         "text": "Відповіді 2 і 3.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "f218a96c-a768-494f-b97b-92c054614e70",
+        "trafficRuleSectionId": "a82e6e82-1d72-444a-98bb-40f96f227837",
+        "position": 1
       }
     ]
   },
@@ -1833,6 +2224,13 @@
         "text": "Знак 5.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "b3a81b41-604f-400e-aacd-a7578c0147b6",
+        "trafficRuleSectionId": "fc7acc7a-8504-48bc-a6c5-d2db3e6afb9b",
+        "position": 1
+      }
     ]
   },
   {
@@ -1874,6 +2272,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "2e021cdd-39eb-41f4-9972-0f938d87ee8a",
+        "trafficRuleSectionId": "7089409e-a5b6-42e1-be3f-a0287207b8c8",
+        "position": 1
+      }
     ]
   },
   {
@@ -1909,6 +2314,13 @@
         "text": "Знак 4.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "eb555bf9-7745-4390-9eae-ca2f9a127bfb",
+        "trafficRuleSectionId": "269080a6-f7e6-40a0-9a0d-b43b07770c04",
+        "position": 1
+      }
     ]
   },
   {
@@ -1938,6 +2350,13 @@
         "text": "Про маршрут об'їзду ділянки дороги, яка тимчасово закрита для руху.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "e7a4fb6d-f7cb-4e4d-afaf-34aafa413706",
+        "trafficRuleSectionId": "269080a6-f7e6-40a0-9a0d-b43b07770c04",
+        "position": 1
+      }
     ]
   },
   {
@@ -1966,6 +2385,13 @@
         "position": 3,
         "text": "Про розташування смуги, спеціально підготовленої для аварійної зупинки транспортних засобів у разі відмови гальмівної системи.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "26634e8a-edb3-407d-b65f-ba5922199bb9",
+        "trafficRuleSectionId": "cbc853c0-c924-4804-ae91-e36fd76f84a9",
+        "position": 1
       }
     ]
   },
@@ -2008,6 +2434,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "71172af0-48a6-480f-af46-6ce632f5cf21",
+        "trafficRuleSectionId": "7f45de44-5bdc-4942-bdce-33f5f60aa2fe",
+        "position": 1
+      }
     ]
   },
   {
@@ -2043,6 +2476,13 @@
         "text": "Пішохідні доріжки.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "4b00c79e-d897-4ff7-a5e4-8377c0c60011",
+        "trafficRuleSectionId": "11ea2ea3-560d-4469-8b1d-65beeacff5e3",
+        "position": 1
+      }
     ]
   },
   {
@@ -2077,6 +2517,13 @@
         "position": 4,
         "text": "Про загальні обмеження швидкості та строк застосування денних ходових вогнів (ближнього світла фар).",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "a0eeb105-3c4f-4262-b67d-c00b93aa9566",
+        "trafficRuleSectionId": "fdb73958-bf7b-4c36-937e-2ef4ece5ab28",
+        "position": 1
       }
     ]
   },
@@ -2119,6 +2566,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "99eda82a-555a-4b15-b679-e70037734b6f",
+        "trafficRuleSectionId": "ba2730d2-038b-43b4-9f9d-73373d7f59b6",
+        "position": 1
+      }
     ]
   },
   {
@@ -2141,6 +2595,13 @@
         "position": 2,
         "text": "Поза населеним пунктом.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "3349feeb-0417-4072-9dac-9f7783059558",
+        "trafficRuleSectionId": "df4c1a18-3eca-4495-bae7-f53249c47bae",
+        "position": 1
       }
     ]
   },
@@ -2171,6 +2632,13 @@
         "text": "Знак 3.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "cfe7f903-a33b-4d7b-a0b5-cf8d7e89475a",
+        "trafficRuleSectionId": "0f2d0244-aebc-4a34-ad11-879c9f849326",
+        "position": 1
+      }
     ]
   },
   {
@@ -2199,6 +2667,13 @@
         "position": 3,
         "text": "Межу, де починається забудова безпосередньо поблизу проїзної частини (за умови наявності такої забудови). Означає обмеження максимальної дозволеної швидкості до 50 км/год.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "c954f28f-1a73-4213-823d-3b645319e261",
+        "trafficRuleSectionId": "7577720b-5e6a-4513-90df-5dd16590f0f3",
+        "position": 1
       }
     ]
   },
@@ -2241,6 +2716,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "f981334e-1804-4bc6-9706-380c585fb62e",
+        "trafficRuleSectionId": "f4f6488a-10c7-46fb-9aee-9a6a3d152fcc",
+        "position": 1
+      }
     ]
   },
   {
@@ -2269,6 +2751,13 @@
         "position": 3,
         "text": "Обидві відповіді правильні.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "265616f5-1282-4269-ba49-1e1e425da252",
+        "trafficRuleSectionId": "0b16257f-2d18-4a51-8c72-2cec2c3b8f81",
+        "position": 1
       }
     ]
   },
@@ -2305,6 +2794,13 @@
         "text": "Знак 4.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "90c11a67-d471-4245-82dd-1233de244646",
+        "trafficRuleSectionId": "5e81af3e-7675-48db-a9e6-2e58bb2a81cf",
+        "position": 1
+      }
     ]
   },
   {
@@ -2333,6 +2829,13 @@
         "position": 3,
         "text": "Початок забудови населеного пункту безпосередньо біля проїзної частини.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "d8115f45-1df4-4d49-9713-b9a190dc12b9",
+        "trafficRuleSectionId": "214a87ef-3b8c-47b7-8c4d-73b239ab554a",
+        "position": 1
       }
     ]
   },
@@ -2363,6 +2866,13 @@
         "text": "Початок щільної забудови безпосередньо біля проїзної частини.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "87afe709-9b7a-496d-8479-806f12810e64",
+        "trafficRuleSectionId": "0e1692c6-da79-431c-a7de-5fd06fea6114",
+        "position": 1
+      }
     ]
   },
   {
@@ -2391,6 +2901,13 @@
         "position": 3,
         "text": "Початок смуги для руху тільки автобусів.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "f3d3f0f6-7dc6-4c26-bec8-b1f428f7a1ee",
+        "trafficRuleSectionId": "71e97e60-4a71-41f3-98e2-58ffaf584484",
+        "position": 1
       }
     ]
   },
@@ -2427,6 +2944,13 @@
         "text": "Знаки 1, 2, 3.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "3274572e-9ceb-4a66-93ed-f8801f5525e8",
+        "trafficRuleSectionId": "11ea2ea3-560d-4469-8b1d-65beeacff5e3",
+        "position": 1
+      }
     ]
   },
   {
@@ -2461,6 +2985,13 @@
         "position": 4,
         "text": "Пішохідні доріжки.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "a63bdc02-e6eb-4041-aaf3-8a88957dddee",
+        "trafficRuleSectionId": "f7a37214-5d3f-4494-bc8f-1b45e75d5ad2",
+        "position": 1
       }
     ]
   },
@@ -2497,6 +3028,13 @@
         "text": "Пішохідні доріжки.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "b48e691e-7aed-4df7-af56-3a6bdebdbb8d",
+        "trafficRuleSectionId": "354db337-0b1c-4a17-a39b-58c934269bbf",
+        "position": 1
+      }
     ]
   },
   {
@@ -2531,6 +3069,13 @@
         "position": 4,
         "text": "Відповіді 1, 2 і 3.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "083bc521-4440-477b-aab5-c4e37ada7348",
+        "trafficRuleSectionId": "806b9cc7-a8e4-414e-86f1-63a93286ffe4",
+        "position": 1
       }
     ]
   },
@@ -2567,6 +3112,13 @@
         "text": "Відповіді 1, 2 і 3.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "08571289-34ea-40f9-b22e-0ca4bed480e1",
+        "trafficRuleSectionId": "806b9cc7-a8e4-414e-86f1-63a93286ffe4",
+        "position": 1
+      }
     ]
   },
   {
@@ -2596,6 +3148,13 @@
         "text": "Місце для посадки і висадки пасажирів.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "5f6ad65c-ec4f-43e9-8731-4038df2b0674",
+        "trafficRuleSectionId": "754f96b1-2c82-4e2f-932f-55e1ce05faee",
+        "position": 1
+      }
     ]
   },
   {
@@ -2624,6 +3183,13 @@
         "position": 3,
         "text": "Місце виїзду з майданчика для стоянки транспортних засобів.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "76331408-0efa-4e45-8a97-e9f495bdc6a7",
+        "trafficRuleSectionId": "d76db5b6-9806-4fec-a977-328fd8410ea5",
+        "position": 1
       }
     ]
   },
@@ -2660,6 +3226,13 @@
         "text": "Знак 4.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "444a2d84-cdc6-4887-8e6f-cd99cacf5106",
+        "trafficRuleSectionId": "10f87136-dfce-4166-aca7-4b98f5c2485d",
+        "position": 1
+      }
     ]
   },
   {
@@ -2688,6 +3261,13 @@
         "position": 3,
         "text": "Велосипедний переїзд.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "a146807c-a13e-4abd-8bd2-06839f9f33c8",
+        "trafficRuleSectionId": "1997d607-54a0-457d-a941-c3c0c83c2351",
+        "position": 1
       }
     ]
   },
@@ -2718,6 +3298,13 @@
         "text": "Пішохідну доріжку.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "dc5699c9-46df-484b-b699-fce06f30a67e",
+        "trafficRuleSectionId": "f4794514-55cc-495c-a01d-179bbe3a61ae",
+        "position": 1
+      }
     ]
   },
   {
@@ -2747,6 +3334,13 @@
         "text": "Початок населеного пункту, де відсутня забудова.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "a31c1aa8-678d-4b36-9036-0dac351e9c64",
+        "trafficRuleSectionId": "c31f2262-cff2-48ae-b87c-dc8b2952691a",
+        "position": 1
+      }
     ]
   },
   {
@@ -2769,6 +3363,13 @@
         "position": 2,
         "text": "Назустріч загальному потоку.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "da0d94c3-d8ba-40c4-ab1d-07d71b55ebd6",
+        "trafficRuleSectionId": "28039bad-3379-47b6-9911-3e410dbe38b6",
+        "position": 1
       }
     ]
   },
@@ -2799,6 +3400,13 @@
         "text": "Початок додаткової смуги руху.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "46199cef-9a50-4dc2-9ecf-76816d639302",
+        "trafficRuleSectionId": "d46873c4-5de5-4147-96de-f62d5e9b444a",
+        "position": 1
+      }
     ]
   },
   {
@@ -2827,6 +3435,13 @@
         "position": 3,
         "text": "Початок додаткової смуги руху.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "14677876-1961-4517-ac7d-5cfdbbde12aa",
+        "trafficRuleSectionId": "a3873b51-aaf9-4725-8141-705451911870",
+        "position": 1
       }
     ]
   },
@@ -2857,6 +3472,13 @@
         "text": "Місця для стоянки транспортних засобів, що здійснюють міжнародні автомобільні перевезення вантажів.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "234537bc-6d82-4684-86d8-8db541dbef6f",
+        "trafficRuleSectionId": "806b9cc7-a8e4-414e-86f1-63a93286ffe4",
+        "position": 1
+      }
     ]
   },
   {
@@ -2879,6 +3501,13 @@
         "position": 2,
         "text": "Місце розташування морського (річкового) порту чи вокзалу.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "103ccfc2-ddc8-4a15-8ea2-b2e63eff7b5f",
+        "trafficRuleSectionId": "7cb3d453-905e-4801-9c85-832e4388d3a3",
+        "position": 1
       }
     ]
   },
@@ -2909,6 +3538,13 @@
         "text": "Загальні обмеження швидкості.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "5bf00a84-0b8e-4f8b-8916-ac2c7c1b8bc1",
+        "trafficRuleSectionId": "b61b5785-1bd9-4c8a-a2c2-2cb14b94f82a",
+        "position": 1
+      }
     ]
   },
   {
@@ -2937,6 +3573,13 @@
         "position": 3,
         "text": "Зону для пішоходів і велосипедистів.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "185f0fb8-8dba-4a60-af85-4469d85300a2",
+        "trafficRuleSectionId": "f43b4aff-a4fa-4797-8f72-7920af290390",
+        "position": 1
       }
     ]
   },
@@ -2967,6 +3610,13 @@
         "text": "Місця, де велосипедна доріжка перетинає проїзну частину.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "77ca1aa6-42bd-458b-9469-62890fdc1582",
+        "trafficRuleSectionId": "b328d057-47aa-4731-9e83-b53eec3ffedf",
+        "position": 1
+      }
     ]
   },
   {
@@ -2995,6 +3645,13 @@
         "position": 3,
         "text": "Велосипедну смугу.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "bffddde7-8a37-4f3d-81b0-75f0df202601",
+        "trafficRuleSectionId": "fe4cca58-4632-4a03-bc4b-bf37e4732df3",
+        "position": 1
       }
     ]
   }

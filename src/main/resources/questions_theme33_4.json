@@ -26,6 +26,13 @@
         "text": "Дозволяє об'їзд перешкоди тільки з лівого боку.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "d85c193a-d1de-456b-ae17-36304c5ea6f9",
+        "trafficRuleSectionId": "78334765-2693-40fc-a1b8-33a39515bd5e",
+        "position": 1
+      }
     ]
   },
   {
@@ -54,6 +61,13 @@
         "position": 3,
         "text": "Зі швидкістю не меншою від тієї, що вказана на знаку.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "4b82f382-f9af-4c13-80d3-0bd2ec18551d",
+        "trafficRuleSectionId": "04957f2b-d70f-43c4-84c5-70c59d29ef85",
+        "position": 1
       }
     ]
   },
@@ -90,6 +104,13 @@
         "text": "Знак 4.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "75f44bf0-75f3-4e2f-b25e-354e5ee7bc05",
+        "trafficRuleSectionId": "d53028d7-2515-4e4c-967f-0e443161ae19",
+        "position": 1
+      }
     ]
   },
   {
@@ -125,6 +146,13 @@
         "text": "Пішоходів і велосипедистів.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "93742018-efaa-4a8c-8209-4a7b862a496e",
+        "trafficRuleSectionId": "0a4407b7-a2f9-420f-b3a1-4af56cb22209",
+        "position": 1
+      }
     ]
   },
   {
@@ -153,6 +181,13 @@
         "position": 3,
         "text": "З лівого боку.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "c44c4881-776b-4fdc-a706-1772d8546df5",
+        "trafficRuleSectionId": "78334765-2693-40fc-a1b8-33a39515bd5e",
+        "position": 1
       }
     ]
   },
@@ -183,6 +218,13 @@
         "text": "По будь-якій дорозі.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "8b04695d-503e-4291-b4f9-d0e018fe6f99",
+        "trafficRuleSectionId": "2b0ea746-2c1a-47f9-8c5c-45979cafb905",
+        "position": 1
+      }
     ]
   },
   {
@@ -205,6 +247,13 @@
         "position": 2,
         "text": "На перехресті з круговим рухом; вимагає об'їзду клумби в напрямку, показаному стрілками.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "f71d2147-3fef-4fec-b293-0d0aa86ba4c9",
+        "trafficRuleSectionId": "4e6a5c7e-e3e2-43cc-a977-2a8014ebe9c2",
+        "position": 1
       }
     ]
   },
@@ -247,6 +296,13 @@
         "text": "Відповіді 1, 2 і 3.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "6f5e4651-aa7a-4e76-bd53-c5234d9ef3ed",
+        "trafficRuleSectionId": "3cb5772b-cbc6-4d57-8b74-d98fd4f07062",
+        "position": 1
+      }
     ]
   },
   {
@@ -288,6 +344,13 @@
         "text": "Відповіді 1, 2 і 3.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "0c020c56-5f47-4703-9151-e91b1754400e",
+        "trafficRuleSectionId": "3cb5772b-cbc6-4d57-8b74-d98fd4f07062",
+        "position": 1
+      }
     ]
   },
   {
@@ -322,6 +385,13 @@
         "position": 4,
         "text": "У будь-якому напрямку.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "f466ffdb-0735-48be-8659-cc066f7b9159",
+        "trafficRuleSectionId": "3cb5772b-cbc6-4d57-8b74-d98fd4f07062",
+        "position": 1
       }
     ]
   },
@@ -358,6 +428,13 @@
         "text": "На велосипедах, а також пішоходам за умови, що поряд немає тротуару або доріжки для руху пішоходів.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "0780054c-026f-4f8f-b3eb-f10e155862bc",
+        "trafficRuleSectionId": "b465b71c-ccc1-4aac-9bcc-fbf6a427a94f",
+        "position": 1
+      }
     ]
   },
   {
@@ -392,6 +469,13 @@
         "position": 4,
         "text": "Усім учасникам руху.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "b2452d97-7791-4713-adeb-7f73f0b78f28",
+        "trafficRuleSectionId": "5dc4ec54-ae68-4868-b0d8-0133f991f1fb",
+        "position": 1
       }
     ]
   },
@@ -428,6 +512,13 @@
         "text": "Праворуч або ліворуч.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "f3d344fc-4db5-4e88-82a5-73c1c37328a7",
+        "trafficRuleSectionId": "c79ec0e6-6706-4af3-a594-a38c95f3767a",
+        "position": 1
+      }
     ]
   },
   {
@@ -457,6 +548,13 @@
         "text": "Прямо або ліворуч.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "00fa9265-9da1-408f-9f9d-3308d786b693",
+        "trafficRuleSectionId": "59851c6b-bc73-444e-839d-b725b2644925",
+        "position": 1
+      }
     ]
   },
   {
@@ -485,6 +583,13 @@
         "position": 3,
         "text": "Тільки на розворот.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "7bf5e4b0-d4ad-4925-bde9-c31a9e8e1c29",
+        "trafficRuleSectionId": "59851c6b-bc73-444e-839d-b725b2644925",
+        "position": 1
       }
     ]
   },
@@ -520,6 +625,13 @@
         "position": 4,
         "text": "У напрямку Б, В або Г.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "a0b0ab20-b897-4cf7-ae5b-a2b22d389eea",
+        "trafficRuleSectionId": "cf0e3400-e7fa-4ee1-8b5d-5446c33d8af1",
+        "position": 1
       }
     ]
   },
@@ -562,6 +674,13 @@
         "text": "Відповіді 1, 2, 3 і 4.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "4a7d1c14-a6ea-497a-8638-f6be6bcbf9b1",
+        "trafficRuleSectionId": "4745fabc-a13c-47f5-bcf2-ec2839939f2c",
+        "position": 1
+      }
     ]
   },
   {
@@ -590,6 +709,13 @@
         "position": 3,
         "text": "Нікому.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "488ed59f-3c16-4a4c-ac54-be79e26904fa",
+        "trafficRuleSectionId": "7c9a384c-d5a0-4b40-b7c5-2139ec0d537e",
+        "position": 1
       }
     ]
   },
@@ -626,6 +752,13 @@
         "text": "У напрямках А, Б і В.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "868dc161-ab2f-4fa7-a932-459b63e51466",
+        "trafficRuleSectionId": "7c9a384c-d5a0-4b40-b7c5-2139ec0d537e",
+        "position": 1
+      }
     ]
   },
   {
@@ -654,6 +787,13 @@
         "position": 3,
         "text": "Дозволяє об'їзд перешкоди тільки з правого боку.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "79698344-2a4d-4f33-ab4b-b7334292355c",
+        "trafficRuleSectionId": "b05b8c08-44e2-49d1-bf12-64cdb82f004e",
+        "position": 1
       }
     ]
   },
@@ -696,6 +836,13 @@
         "text": "Відповіді 1, 2, 3 і 4.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "416d9ad7-4683-4807-83c5-ed9855f8eb40",
+        "trafficRuleSectionId": "5d4dc2ac-8036-4389-9227-e9440420c6a2",
+        "position": 1
+      }
     ]
   },
   {
@@ -731,6 +878,13 @@
         "text": "У напрямках В і Г.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "f8097724-9292-4f0c-903f-595546008885",
+        "trafficRuleSectionId": "5d4dc2ac-8036-4389-9227-e9440420c6a2",
+        "position": 1
+      }
     ]
   },
   {
@@ -753,6 +907,13 @@
         "position": 2,
         "text": "Заборонено.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "6627b6bc-795f-48a6-8a4c-f50b71c95190",
+        "trafficRuleSectionId": "5d4dc2ac-8036-4389-9227-e9440420c6a2",
+        "position": 1
       }
     ]
   },
@@ -789,6 +950,13 @@
         "text": "Дозволено тільки в другий проїзд.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "0bba2b97-e81e-4ae9-954c-4c3d4394f5ae",
+        "trafficRuleSectionId": "5d4dc2ac-8036-4389-9227-e9440420c6a2",
+        "position": 1
+      }
     ]
   },
   {
@@ -811,6 +979,13 @@
         "position": 2,
         "text": "Тільки прямо.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "6c488efb-b272-4cd0-b7a8-1665407e8a98",
+        "trafficRuleSectionId": "5d4dc2ac-8036-4389-9227-e9440420c6a2",
+        "position": 1
       }
     ]
   },
@@ -840,6 +1015,13 @@
         "position": 3,
         "text": "Перестроїтися на праву смугу лише в тому разі, якщо є перешкода.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "3b80fa22-6cd6-4bf5-ae2f-2aecb136844d",
+        "trafficRuleSectionId": "b05b8c08-44e2-49d1-bf12-64cdb82f004e",
+        "position": 1
       }
     ]
   },
@@ -876,6 +1058,18 @@
         "text": "Забороняють стоянку.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "993cf3dd-c70f-43e2-9c98-09f96d977812",
+        "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
+        "position": 1
+      },
+      {
+        "id": "f7a7e116-d9a2-4134-ab94-0a20d45ee657",
+        "trafficRuleSectionId": "cef33bc5-9c56-45f1-89ef-321f62f216cb",
+        "position": 2
+      }
     ]
   },
   {
@@ -904,6 +1098,13 @@
         "position": 3,
         "text": "Суміжну пішохідну та велосипедну доріжки.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "3698a5d5-885e-4565-9a73-cb4c2135041c",
+        "trafficRuleSectionId": "629d4e9a-18e1-4bd8-941b-43e47b3a0732",
+        "position": 1
       }
     ]
   },
@@ -934,6 +1135,13 @@
         "text": "Місця розташування шиномонтажу.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "5e9d27e4-a8b6-40bd-8275-44a0ef12f5dd",
+        "trafficRuleSectionId": "820540cd-d103-493f-901a-4a0e233d2590",
+        "position": 1
+      }
     ]
   },
   {
@@ -962,6 +1170,13 @@
         "position": 3,
         "text": "Де велосипедна доріжка перетинає проїзну частину.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "cd6587a6-b40c-4dfb-b258-9c9049c39cc8",
+        "trafficRuleSectionId": "f577fb6d-fe5b-4caa-80a4-10d973920adb",
+        "position": 1
       }
     ]
   }

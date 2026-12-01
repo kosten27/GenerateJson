@@ -26,6 +26,13 @@
         "text": "На регульованому і нерегульованому перехрестях.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "5a0da9f9-c8ba-411c-9c78-87664632b488",
+        "trafficRuleSectionId": "079eb9bc-1e0c-43d8-9f81-08d28c67ae75",
+        "position": 1
+      }
     ]
   },
   {
@@ -55,6 +62,13 @@
         "text": "Проїхав, не зупинившись, не даючи дорогу іншим транспортним засобам.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "80d68564-ce06-484b-b041-d7c0116aa243",
+        "trafficRuleSectionId": "079eb9bc-1e0c-43d8-9f81-08d28c67ae75",
+        "position": 1
+      }
     ]
   },
   {
@@ -77,6 +91,13 @@
         "position": 2,
         "text": "Необов’язкова.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "c11dfcac-8b3b-4317-9550-6c349a1812ea",
+        "trafficRuleSectionId": "079eb9bc-1e0c-43d8-9f81-08d28c67ae75",
+        "position": 1
       }
     ]
   },
@@ -112,6 +133,13 @@
         "position": 4,
         "text": "Знак 4.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "7bb92de9-0cf6-40c6-b44d-43d24038d257",
+        "trafficRuleSectionId": "079eb9bc-1e0c-43d8-9f81-08d28c67ae75",
+        "position": 1
       }
     ]
   },
@@ -154,6 +182,13 @@
         "text": "Знаки 1 і 2.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "7be8afe3-cb6e-4781-a3b5-3192346a6dab",
+        "trafficRuleSectionId": "ed013640-495d-44ab-b3dd-4173ec96a8a6",
+        "position": 1
+      }
     ]
   },
   {
@@ -195,6 +230,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "3443041c-77e0-4483-bf7b-0d66b112ef70",
+        "trafficRuleSectionId": "2978b727-4f76-46ee-abf0-3cf03a68140e",
+        "position": 1
+      }
     ]
   },
   {
@@ -230,6 +272,13 @@
         "text": "На підйомах і спусках.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "bbc971d7-7837-4a6b-956b-404b251dbba3",
+        "trafficRuleSectionId": "2978b727-4f76-46ee-abf0-3cf03a68140e",
+        "position": 1
+      }
     ]
   },
   {
@@ -253,6 +302,13 @@
         "text": "Проїдете другим, не маючи переваги.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "3745317e-a00e-49ca-be63-a51049826d8e",
+        "trafficRuleSectionId": "2978b727-4f76-46ee-abf0-3cf03a68140e",
+        "position": 1
+      }
     ]
   },
   {
@@ -275,6 +331,13 @@
         "position": 2,
         "text": "Водій вантажного автомобіля.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "2ec636b0-cb62-4b56-adce-1c7ae55768f0",
+        "trafficRuleSectionId": "2978b727-4f76-46ee-abf0-3cf03a68140e",
+        "position": 1
       }
     ]
   },
@@ -317,6 +380,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "711bdeeb-d500-4344-aef9-22ef055f113c",
+        "trafficRuleSectionId": "2978b727-4f76-46ee-abf0-3cf03a68140e",
+        "position": 1
+      }
     ]
   },
   {
@@ -357,6 +427,13 @@
         "position": 5,
         "text": "Знак 5.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "83615943-0d90-4e42-a3ba-83bb68136746",
+        "trafficRuleSectionId": "3ba200aa-316e-464d-bef9-65485b4e2b59",
+        "position": 1
       }
     ]
   },
@@ -399,6 +476,13 @@
         "text": "У місцях, де закінчується односторонній рух.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "d5942d9e-1c0d-45a2-bfd2-58c1cd9e4ebd",
+        "trafficRuleSectionId": "3ba200aa-316e-464d-bef9-65485b4e2b59",
+        "position": 1
+      }
     ]
   },
   {
@@ -422,6 +506,13 @@
         "text": "Маючи перевагу, проїхати першим.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "384952a3-98ff-4f56-a6a2-c79e79e361cd",
+        "trafficRuleSectionId": "3ba200aa-316e-464d-bef9-65485b4e2b59",
+        "position": 1
+      }
     ]
   },
   {
@@ -444,6 +535,13 @@
         "position": 2,
         "text": "Перед перехрестями, на яких водієві транспортного засобу надається право першочергового проїзду нерегульованих перехресть.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "cd5089b7-7503-4a84-803d-bed0e4d7a266",
+        "trafficRuleSectionId": "f13f4413-dc1c-44f2-81a4-c330c0752556",
+        "position": 1
       }
     ]
   },
@@ -480,6 +578,13 @@
         "text": "Знак 4.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "f33881cd-1fd4-49e6-96cb-971f144d0b83",
+        "trafficRuleSectionId": "f13f4413-dc1c-44f2-81a4-c330c0752556",
+        "position": 1
+      }
     ]
   },
   {
@@ -502,6 +607,13 @@
         "position": 2,
         "text": "Ні.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "afd8d4d2-d376-4d12-a51c-70b60e203d72",
+        "trafficRuleSectionId": "ed013640-495d-44ab-b3dd-4173ec96a8a6",
+        "position": 1
       }
     ]
   },
@@ -532,6 +644,13 @@
         "text": "Водій зупинився перед знаком «Проїзд без зупинки заборонено» і не дав нікому дорогу.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "aceba1b4-9c3a-4128-8da2-2d52e7c93546",
+        "trafficRuleSectionId": "ed013640-495d-44ab-b3dd-4173ec96a8a6",
+        "position": 1
+      }
     ]
   },
   {
@@ -554,6 +673,13 @@
         "position": 2,
         "text": "Повинен.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "c0e727de-8e89-4023-ac36-81fda48689ff",
+        "trafficRuleSectionId": "ed013640-495d-44ab-b3dd-4173ec96a8a6",
+        "position": 1
       }
     ]
   },
@@ -584,6 +710,13 @@
         "text": "В обох ситуаціях.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "73d3d216-7b75-4989-bc42-9c2f0e62732d",
+        "trafficRuleSectionId": "ed013640-495d-44ab-b3dd-4173ec96a8a6",
+        "position": 1
+      }
     ]
   },
   {
@@ -612,6 +745,13 @@
         "position": 3,
         "text": "Обидва знаки.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "c8185c04-8fb8-4bee-9fce-4b63ecc48401",
+        "trafficRuleSectionId": "ed013640-495d-44ab-b3dd-4173ec96a8a6",
+        "position": 1
       }
     ]
   },
@@ -654,6 +794,13 @@
         "text": "Знаки 1 і 2.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "cbdbdbd7-5869-4874-9913-1283a91200ea",
+        "trafficRuleSectionId": "e98ccb3c-a977-457d-ba15-8220521e4989",
+        "position": 1
+      }
     ]
   },
   {
@@ -683,6 +830,13 @@
         "text": "Надає водієві право на першочерговий проїзд перехрестя.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "e1e21ed7-d9f3-4276-937e-e8abf9938912",
+        "trafficRuleSectionId": "e98ccb3c-a977-457d-ba15-8220521e4989",
+        "position": 1
+      }
     ]
   },
   {
@@ -705,6 +859,13 @@
         "position": 2,
         "text": "Дати дорогу зустрічному автомобілю.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "ad770aad-f827-4a04-9c8d-8b0cb150d7cc",
+        "trafficRuleSectionId": "3ba200aa-316e-464d-bef9-65485b4e2b59",
+        "position": 1
       }
     ]
   }

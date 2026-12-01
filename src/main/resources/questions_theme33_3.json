@@ -32,6 +32,13 @@
         "text": "Знак 4.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "62b17698-7e62-46d7-8259-2621027335dd",
+        "trafficRuleSectionId": "17cc2728-c735-4998-b073-9f977e222cc9",
+        "position": 1
+      }
     ]
   },
   {
@@ -72,6 +79,13 @@
         "position": 5,
         "text": "Відповіді 1, 2 і 3.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "c8e457d4-adc5-43fa-87bc-f7c159e7db6d",
+        "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
+        "position": 1
       }
     ]
   },
@@ -114,6 +128,13 @@
         "text": "Відповіді 1, 2 і 3.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "c451dea6-b2b8-4854-8099-b7ba3f8c38c3",
+        "trafficRuleSectionId": "cef33bc5-9c56-45f1-89ef-321f62f216cb",
+        "position": 1
+      }
     ]
   },
   {
@@ -142,6 +163,13 @@
         "position": 3,
         "text": "Дозволено на час до 5 хвилин.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "93e1ab1b-3428-43d3-890c-8959e37993d2",
+        "trafficRuleSectionId": "cef33bc5-9c56-45f1-89ef-321f62f216cb",
+        "position": 1
       }
     ]
   },
@@ -178,6 +206,13 @@
         "text": "Знак 4.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "61381a06-6083-4b66-aa3d-33fd9666b266",
+        "trafficRuleSectionId": "fe75514d-783d-44b3-a619-31839e934919",
+        "position": 1
+      }
     ]
   },
   {
@@ -213,6 +248,13 @@
         "text": "Знак 4.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "7309a996-85a1-4680-b5f3-6c69479ff245",
+        "trafficRuleSectionId": "1dfa2af0-9231-4f70-bb33-65ef369d5fa7",
+        "position": 1
+      }
     ]
   },
   {
@@ -242,6 +284,18 @@
         "text": "З 7:00 до 24:00.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "a8378529-045e-48c2-a544-e5c8173a16b5",
+        "trafficRuleSectionId": "fe75514d-783d-44b3-a619-31839e934919",
+        "position": 1
+      },
+      {
+        "id": "233aafb3-669e-4121-80b4-1f5eeb14623d",
+        "trafficRuleSectionId": "1dfa2af0-9231-4f70-bb33-65ef369d5fa7",
+        "position": 2
+      }
     ]
   },
   {
@@ -270,6 +324,13 @@
         "position": 3,
         "text": "Стоянку транспортних засобів.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "0a6c7d06-7664-4d0e-954c-a7b433c76ab8",
+        "trafficRuleSectionId": "cef33bc5-9c56-45f1-89ef-321f62f216cb",
+        "position": 1
       }
     ]
   },
@@ -305,6 +366,13 @@
         "position": 4,
         "text": "З білою суцільною лінією розмітки, яка наноситься біля краю проїзної частини або по верху бордюру.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "ce5fdc05-d4dd-4735-8b47-8f9bd1bae6ce",
+        "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
+        "position": 1
       }
     ]
   },
@@ -347,6 +415,28 @@
         "text": "Усі перелічені вище знаки.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "484e5a5b-d23a-4e51-995c-b5bb3fa98251",
+        "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
+        "position": 1
+      },
+      {
+        "id": "c3c9b931-7b02-499b-8457-da35d5912651",
+        "trafficRuleSectionId": "cef33bc5-9c56-45f1-89ef-321f62f216cb",
+        "position": 2
+      },
+      {
+        "id": "4eab7f17-7fb6-40fe-9442-8cc2b45758c1",
+        "trafficRuleSectionId": "fe75514d-783d-44b3-a619-31839e934919",
+        "position": 3
+      },
+      {
+        "id": "0bfd1dcf-65d8-496e-8046-9af4d5ac1645",
+        "trafficRuleSectionId": "1dfa2af0-9231-4f70-bb33-65ef369d5fa7",
+        "position": 4
+      }
     ]
   },
   {
@@ -381,6 +471,13 @@
         "position": 4,
         "text": "Визначає територію в населеному пункті, на якій заборонено зупинку всіх транспортних засобів.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "8b89d480-5766-4975-adba-b3cb9bee06ca",
+        "trafficRuleSectionId": "1531d132-b8f3-49fd-b707-e4d63637308d",
+        "position": 1
       }
     ]
   },
@@ -417,6 +514,13 @@
         "text": "Знак 4.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "45aceb7e-15fb-41dc-b6f1-316e687d02de",
+        "trafficRuleSectionId": "08d00394-86c9-4b33-b54c-0a144c5eb202",
+        "position": 1
+      }
     ]
   },
   {
@@ -445,6 +549,13 @@
         "position": 3,
         "text": "Перед контрольними пунктами пропуску, біля яких зупинка обов'язкова.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "49568039-dd47-4a74-89b6-6f5504766898",
+        "trafficRuleSectionId": "f9875a94-fc4c-4a9f-96b5-5aa29f96dbd3",
+        "position": 1
       }
     ]
   },
@@ -487,6 +598,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "ef9fc51f-e64a-4bbd-989d-9b5a25e2c884",
+        "trafficRuleSectionId": "a296f689-eb08-4597-aa6f-32f90074d245",
+        "position": 1
+      }
     ]
   },
   {
@@ -515,6 +633,13 @@
         "position": 3,
         "text": "Обов'язково зупинитися перед позначеним місцем.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "29586953-31c4-4615-a2e1-dbf2c756226d",
+        "trafficRuleSectionId": "a296f689-eb08-4597-aa6f-32f90074d245",
+        "position": 1
       }
     ]
   },
@@ -545,6 +670,13 @@
         "text": "Кінець дії всіх заборон і обмежень, запроваджених деякими заборонними дорожніми знаками.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "d6fa2e6c-f72f-4d6b-b8b6-5afb13b9256f",
+        "trafficRuleSectionId": "f8ec5d04-3190-47c4-af98-dc415a3c2a4b",
+        "position": 1
+      }
     ]
   },
   {
@@ -567,6 +699,13 @@
         "position": 2,
         "text": "Заборонено.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "2badebb6-9410-487d-aba9-71ada950ed90",
+        "trafficRuleSectionId": "a17d79cd-7206-4430-bf1d-41970aad1e5d",
+        "position": 1
       }
     ]
   },
@@ -609,6 +748,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "b6b2896e-3916-4c53-9446-a8119e57d03c",
+        "trafficRuleSectionId": "0901b693-3826-4716-a95c-a97b35c6b5a2",
+        "position": 1
+      }
     ]
   },
   {
@@ -650,6 +796,13 @@
         "text": "Відповіді 1 і 2.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "7cb07daf-f771-490d-82cb-38b610825ef7",
+        "trafficRuleSectionId": "65c26c2d-b977-489b-8641-23afa828e15f",
+        "position": 1
+      }
     ]
   },
   {
@@ -685,6 +838,13 @@
         "text": "У напрямках А і В.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "da74ce2c-f477-486e-a20c-9e37ca7aadf8",
+        "trafficRuleSectionId": "14c636d7-d4db-4631-901f-c8a523f779d2",
+        "position": 1
+      }
     ]
   },
   {
@@ -714,6 +874,13 @@
         "text": "У будь-якому із зазначених напрямків.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "425495dc-ef88-4d66-ac9c-1d2cc60657da",
+        "trafficRuleSectionId": "14c636d7-d4db-4631-901f-c8a523f779d2",
+        "position": 1
+      }
     ]
   },
   {
@@ -736,6 +903,13 @@
         "position": 2,
         "text": "Дозволено.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "892cd732-043c-43d1-a452-e7fb692a7385",
+        "trafficRuleSectionId": "cbef4fc1-8094-431b-80e2-39625789f163",
+        "position": 1
       }
     ]
   },
@@ -765,6 +939,13 @@
         "position": 3,
         "text": "По траєкторіях А і Б.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "d2a306b1-6a0b-4a5f-adce-9889287c03d4",
+        "trafficRuleSectionId": "cbef4fc1-8094-431b-80e2-39625789f163",
+        "position": 1
       }
     ]
   },
@@ -801,6 +982,13 @@
         "text": "По траєкторіях А і В.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "9d53c319-6f02-4fa9-9782-cfa338a47b33",
+        "trafficRuleSectionId": "cbef4fc1-8094-431b-80e2-39625789f163",
+        "position": 1
+      }
     ]
   },
   {
@@ -823,6 +1011,13 @@
         "position": 2,
         "text": "Заборонено.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "2705847d-56f5-4467-bf00-990289b963a4",
+        "trafficRuleSectionId": "7ad14d31-0eea-413b-bf72-aaf8c794983e",
+        "position": 1
       }
     ]
   },
@@ -852,6 +1047,13 @@
         "position": 3,
         "text": "По будь-якій траєкторії.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "7fc8c8d8-bd0a-4255-99cc-76504a06ea1a",
+        "trafficRuleSectionId": "7ad14d31-0eea-413b-bf72-aaf8c794983e",
+        "position": 1
       }
     ]
   },
@@ -887,6 +1089,13 @@
         "position": 4,
         "text": "Знаки 2 і 3.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "fa89e392-2c26-4cf0-98db-0c6c9c1d8f7b",
+        "trafficRuleSectionId": "7ad14d31-0eea-413b-bf72-aaf8c794983e",
+        "position": 1
       }
     ]
   },
@@ -929,6 +1138,13 @@
         "text": "Відповіді 1, 2, 3 і 4.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "013f9518-30db-4113-8eaa-d5266e831d10",
+        "trafficRuleSectionId": "0901b693-3826-4716-a95c-a97b35c6b5a2",
+        "position": 1
+      }
     ]
   },
   {
@@ -970,6 +1186,13 @@
         "text": "Знаки 2 і 3.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "07ca285d-f30c-47d5-bfc9-aa3b7cc18c7b",
+        "trafficRuleSectionId": "954bb41e-f88e-4673-b5e8-be6a550c35e4",
+        "position": 1
+      }
     ]
   },
   {
@@ -1004,6 +1227,13 @@
         "position": 4,
         "text": "Транспортних засобів, що перевозять вибухові та легкозаймисті вантажі.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "74cb7a8d-cda2-452b-9313-5f0c5266a7df",
+        "trafficRuleSectionId": "954bb41e-f88e-4673-b5e8-be6a550c35e4",
+        "position": 1
       }
     ]
   },
@@ -1040,6 +1270,13 @@
         "text": "Знак 4.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "36998eed-731b-42fe-ac6c-968a49b3d99b",
+        "trafficRuleSectionId": "d2851e1d-62b3-4dfa-9df9-8ee8626f0d9c",
+        "position": 1
+      }
     ]
   },
   {
@@ -1062,6 +1299,13 @@
         "position": 2,
         "text": "Заборонено.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "2c5576ec-2b7b-4097-a061-72b23e176b98",
+        "trafficRuleSectionId": "d2851e1d-62b3-4dfa-9df9-8ee8626f0d9c",
+        "position": 1
       }
     ]
   },
@@ -1098,6 +1342,13 @@
         "text": "Усіх транспортних засобів, габаритна ширина яких (з вантажем чи без нього) більша від зазначеної на знакові.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "8335ec4a-24c2-4bb0-8a0e-c59754d6418b",
+        "trafficRuleSectionId": "d585cb2a-f1e9-4fef-8642-a0a6a25d7447",
+        "position": 1
+      }
     ]
   },
   {
@@ -1132,6 +1383,13 @@
         "position": 4,
         "text": "Відповіді 1 і 2.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "bdc9ffce-1d6b-4045-b9e9-fc063a16fd51",
+        "trafficRuleSectionId": "0901b693-3826-4716-a95c-a97b35c6b5a2",
+        "position": 1
       }
     ]
   },
@@ -1168,6 +1426,13 @@
         "text": "Відповіді 1 і 3.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "e2253c4a-1ab8-4f19-80c1-a43ea0ef8bb8",
+        "trafficRuleSectionId": "bea743ef-e605-4b0a-b300-b136f628db67",
+        "position": 1
+      }
     ]
   },
   {
@@ -1203,6 +1468,13 @@
         "text": "Обгін усіх вантажних автомобілів і тракторів.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "c6e3a938-07fc-49e9-aa04-5937e350c27f",
+        "trafficRuleSectionId": "e156d1be-6b5a-432a-8b21-13ceb88cbfa7",
+        "position": 1
+      }
     ]
   },
   {
@@ -1225,6 +1497,13 @@
         "position": 2,
         "text": "Заборонено.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "0ea96a6e-5994-4c46-9e78-42219ca62f99",
+        "trafficRuleSectionId": "e156d1be-6b5a-432a-8b21-13ceb88cbfa7",
+        "position": 1
       }
     ]
   },
@@ -1267,6 +1546,13 @@
         "text": "Знак 5.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "4744539f-9830-4a15-b88e-58f8ccc8e1e2",
+        "trafficRuleSectionId": "28759815-1569-4b53-a4ab-69a128a1f2e1",
+        "position": 1
+      }
     ]
   },
   {
@@ -1301,6 +1587,13 @@
         "position": 4,
         "text": "Знак 4.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "d65a558f-7887-4257-8746-4898a452b80f",
+        "trafficRuleSectionId": "28759815-1569-4b53-a4ab-69a128a1f2e1",
+        "position": 1
       }
     ]
   },
@@ -1337,6 +1630,13 @@
         "text": "Заборонено рух транспортних засобів, довжина яких (з вантажем чи без нього) перевищує зазначену на знакові.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "ec6a271b-de6e-41e7-a0f6-e9f7d6fcc5ee",
+        "trafficRuleSectionId": "28759815-1569-4b53-a4ab-69a128a1f2e1",
+        "position": 1
+      }
     ]
   },
   {
@@ -1371,6 +1671,13 @@
         "position": 4,
         "text": "Знак 4.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "6a98ab1f-a928-4c7f-babb-60079505b384",
+        "trafficRuleSectionId": "9c12c849-0ca0-402e-bcd9-f62354eddeea",
+        "position": 1
       }
     ]
   },
@@ -1407,6 +1714,13 @@
         "text": "Знак 4.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "8a60fe50-5084-4e1f-91b7-e262cb1046f1",
+        "trafficRuleSectionId": "06abdf0e-f2fc-4c18-82a5-61604ddfd17b",
+        "position": 1
+      }
     ]
   },
   {
@@ -1429,6 +1743,13 @@
         "position": 2,
         "text": "У зоні, на в'їзді в яку встановлений, забороняє рух зі швидкістю, що перевищує зазначену на знакові.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "88dbcff9-f329-4aab-b8bb-87e98ae1d1a0",
+        "trafficRuleSectionId": "801ceeac-8f2e-4b6a-a902-ca6cb2e08b7f",
+        "position": 1
       }
     ]
   },
@@ -1471,6 +1792,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "d99951b7-acd1-4b30-ae8d-14ec4fa92260",
+        "trafficRuleSectionId": "6f6807d2-00d5-49df-85c6-6ae2ea8b3f38",
+        "position": 1
+      }
     ]
   },
   {
@@ -1500,6 +1828,13 @@
         "text": "Дозволено тільки в тому разі, коли без цього неможливо запобігти дорожньо-транспортній пригоді.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "d04d105d-09b7-441b-a944-7e0fb3d65e8d",
+        "trafficRuleSectionId": "e9fe2ed2-e555-40ef-98ff-423a7ce492c6",
+        "position": 1
+      }
     ]
   },
   {
@@ -1522,6 +1857,13 @@
         "position": 2,
         "text": "Дозволено.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "5a8bfaa1-e64d-40a6-9b18-66b54945afc9",
+        "trafficRuleSectionId": "1eed57e9-228e-40fa-8e92-6a6462a43b6d",
+        "position": 1
       }
     ]
   },
@@ -1558,6 +1900,13 @@
         "text": "На трактори.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "86c58593-e669-4edc-aa5c-8bf2b0253511",
+        "trafficRuleSectionId": "1eed57e9-228e-40fa-8e92-6a6462a43b6d",
+        "position": 1
+      }
     ]
   },
   {
@@ -1580,6 +1929,13 @@
         "position": 2,
         "text": "Заборонено.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "75982439-a51e-4fda-81ab-cfe6a3b47497",
+        "trafficRuleSectionId": "e156d1be-6b5a-432a-8b21-13ceb88cbfa7",
+        "position": 1
       }
     ]
   },
@@ -1610,6 +1966,13 @@
         "text": "Якщо вантажний автомобіль рухається зі швидкістю менш ніж 30 км/год.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "71688d41-ebe7-491b-83f5-da691dd1db74",
+        "trafficRuleSectionId": "e156d1be-6b5a-432a-8b21-13ceb88cbfa7",
+        "position": 1
+      }
     ]
   },
   {
@@ -1638,6 +2001,13 @@
         "position": 3,
         "text": "Дозволено, якщо швидкість транспорту, який обганяють, менш ніж 30 км/год.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "671bee11-f441-4c56-89e3-90a9928f2ab5",
+        "trafficRuleSectionId": "e156d1be-6b5a-432a-8b21-13ceb88cbfa7",
+        "position": 1
       }
     ]
   },
@@ -1668,6 +2038,13 @@
         "text": "Випередження усіх транспортних засобів, крім поодиноких, що рухаються із швидкістю менше 30 км/год.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "6b262725-90d9-4ea5-bb50-102f5bef7734",
+        "trafficRuleSectionId": "e156d1be-6b5a-432a-8b21-13ceb88cbfa7",
+        "position": 1
+      }
     ]
   },
   {
@@ -1696,6 +2073,13 @@
         "position": 3,
         "text": "Дія зображеного дорожнього знака поширюється на всі без винятку транспортні засоби.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "c821cf37-53c5-4a2c-8907-ddb675e24366",
+        "trafficRuleSectionId": "e156d1be-6b5a-432a-8b21-13ceb88cbfa7",
+        "position": 1
       }
     ]
   },
@@ -1738,6 +2122,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "95dd2e31-6284-4cb5-bba9-ec1bda959082",
+        "trafficRuleSectionId": "e156d1be-6b5a-432a-8b21-13ceb88cbfa7",
+        "position": 1
+      }
     ]
   },
   {
@@ -1766,6 +2157,13 @@
         "position": 3,
         "text": "Кінець зони дії знака «Обгін заборонено».",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "02cf3d91-711e-4df8-9174-bd71465c56e1",
+        "trafficRuleSectionId": "f8ec5d04-3190-47c4-af98-dc415a3c2a4b",
+        "position": 1
       }
     ]
   },
@@ -1808,6 +2206,13 @@
         "text": "Знак 5.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "74f57d71-fd6c-4641-b63d-6855d77c9c94",
+        "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
+        "position": 1
+      }
     ]
   },
   {
@@ -1849,6 +2254,18 @@
         "text": "Відповіді 1, 2 і 3.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "41dcd46d-99f2-41f8-8864-bddc14e966d0",
+        "trafficRuleSectionId": "7a20dc58-c997-43b6-a71b-7318ab7da2e1",
+        "position": 1
+      },
+      {
+        "id": "daec5217-fc9c-4059-8f72-5d6b1831014f",
+        "trafficRuleSectionId": "f43b4aff-a4fa-4797-8f72-7920af290390",
+        "position": 2
+      }
     ]
   },
   {
@@ -1871,6 +2288,18 @@
         "position": 2,
         "text": "Заборонено.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "4b5f9388-89d7-4da5-aac0-37a2f8c42ff5",
+        "trafficRuleSectionId": "7a20dc58-c997-43b6-a71b-7318ab7da2e1",
+        "position": 1
+      },
+      {
+        "id": "03282741-98b8-4e86-998a-3d3e62ba09b3",
+        "trafficRuleSectionId": "f43b4aff-a4fa-4797-8f72-7920af290390",
+        "position": 2
       }
     ]
   },
@@ -1913,6 +2342,13 @@
         "text": "Відповіді 2 і 3.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "14544fcb-ec46-4a3f-8f22-5e3ccda5b8ab",
+        "trafficRuleSectionId": "3cb5772b-cbc6-4d57-8b74-d98fd4f07062",
+        "position": 1
+      }
     ]
   },
   {
@@ -1936,6 +2372,13 @@
         "text": "Заборонено.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "53ce870f-ef92-440e-8f2a-b411b3dc380c",
+        "trafficRuleSectionId": "18ae9be0-f8e3-4544-b946-640b9e3bdadd",
+        "position": 1
+      }
     ]
   },
   {
@@ -1958,6 +2401,13 @@
         "position": 2,
         "text": "Дозволено.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "ea0e1aa0-8ae5-4607-a9c8-804bfb535509",
+        "trafficRuleSectionId": "18ae9be0-f8e3-4544-b946-640b9e3bdadd",
+        "position": 1
       }
     ]
   },
@@ -2000,6 +2450,13 @@
         "text": "Відповіді 1, 2 і 3.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "66959c8d-525c-47ab-b59f-0911f79319aa",
+        "trafficRuleSectionId": "44a5866e-dfdc-4a30-86c6-5d617321d3b4",
+        "position": 1
+      }
     ]
   },
   {
@@ -2041,6 +2498,13 @@
         "text": "Мопеди і велосипеди.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "f6850bc5-a1af-4653-a0a0-b9befbabf2cf",
+        "trafficRuleSectionId": "e33af071-cb30-4616-8011-f62f89a5b734",
+        "position": 1
+      }
     ]
   },
   {
@@ -2069,6 +2533,13 @@
         "position": 3,
         "text": "Велосипедів.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "4a9a0950-e3e8-406d-ad13-c301ecee4525",
+        "trafficRuleSectionId": "58f51fd3-a2e5-4003-90fb-04977edb393b",
+        "position": 1
       }
     ]
   },
@@ -2111,6 +2582,13 @@
         "text": "Знаки 1 і 2.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "5eeb5730-84d5-4e4f-8000-63b4721b19ec",
+        "trafficRuleSectionId": "003f7c5e-3226-4b81-a337-ed9cd80fd2e6",
+        "position": 1
+      }
     ]
   },
   {
@@ -2133,6 +2611,13 @@
         "position": 2,
         "text": "Дозволено.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "f5a38b1e-fee1-4e2f-8c97-830469606e07",
+        "trafficRuleSectionId": "53f17ca5-6273-4f05-865e-23430ccb11a1",
+        "position": 1
       }
     ]
   },
@@ -2157,6 +2642,18 @@
         "text": "Заборонено.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "26eea540-9efd-47e5-8ac6-bba677f2e31d",
+        "trafficRuleSectionId": "7a20dc58-c997-43b6-a71b-7318ab7da2e1",
+        "position": 1
+      },
+      {
+        "id": "58f21086-d412-41a9-af12-63ea20232ce2",
+        "trafficRuleSectionId": "f43b4aff-a4fa-4797-8f72-7920af290390",
+        "position": 2
+      }
     ]
   },
   {
@@ -2180,6 +2677,18 @@
         "text": "Заборонено.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "3cbf0434-c87a-41b7-8aad-93a4afb6a2fa",
+        "trafficRuleSectionId": "7a20dc58-c997-43b6-a71b-7318ab7da2e1",
+        "position": 1
+      },
+      {
+        "id": "432f5776-d67b-42f6-9dd8-e2e9f1acdcac",
+        "trafficRuleSectionId": "a17d79cd-7206-4430-bf1d-41970aad1e5d",
+        "position": 2
+      }
     ]
   },
   {
@@ -2202,6 +2711,18 @@
         "position": 2,
         "text": "Заборонено.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "b18a0154-cd5b-47d1-9ea7-a84c12204e5f",
+        "trafficRuleSectionId": "7a20dc58-c997-43b6-a71b-7318ab7da2e1",
+        "position": 1
+      },
+      {
+        "id": "e4716580-8f56-4b4c-b534-9fc951a4a71f",
+        "trafficRuleSectionId": "f43b4aff-a4fa-4797-8f72-7920af290390",
+        "position": 2
       }
     ]
   },
@@ -2244,6 +2765,13 @@
         "text": "Відповіді 1 і 2.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "2be50426-8fc0-48b7-9d0a-c185be2b99a6",
+        "trafficRuleSectionId": "53f17ca5-6273-4f05-865e-23430ccb11a1",
+        "position": 1
+      }
     ]
   },
   {
@@ -2284,6 +2812,13 @@
         "position": 5,
         "text": "Відповіді 1, 2, 3 і 4.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "b72774e1-3574-4e19-a941-7f449f1a9253",
+        "trafficRuleSectionId": "53f17ca5-6273-4f05-865e-23430ccb11a1",
+        "position": 1
       }
     ]
   },
@@ -2326,6 +2861,13 @@
         "text": "Ніхто не порушує.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "0ffa810f-414f-4fb6-baec-12027f305b1e",
+        "trafficRuleSectionId": "53f17ca5-6273-4f05-865e-23430ccb11a1",
+        "position": 1
+      }
     ]
   },
   {
@@ -2366,6 +2908,13 @@
         "position": 5,
         "text": "Відповіді 1, 2 і 3.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "2820ca52-aeec-4e25-bb0e-be9657dcf0af",
+        "trafficRuleSectionId": "53f17ca5-6273-4f05-865e-23430ccb11a1",
+        "position": 1
       }
     ]
   },
@@ -2408,6 +2957,13 @@
         "text": "Знак 5.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "8763b811-ca6f-41d7-9d00-8021bf14dde6",
+        "trafficRuleSectionId": "a4b2b892-e35d-4664-83b0-c3ea2051c703",
+        "position": 1
+      }
     ]
   },
   {
@@ -2441,6 +2997,13 @@
         "text": "З білою суцільною лінією розмітки, яка наноситься біля краю проїзної частини або по верху бордюру.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "0c1ac127-26f5-4922-aa35-ab0d938bd6d8",
+        "trafficRuleSectionId": "cef33bc5-9c56-45f1-89ef-321f62f216cb",
+        "position": 1
+      }
     ]
   },
   {
@@ -2469,6 +3032,13 @@
         "position": 3,
         "text": "Забороняє рух усіх транспортних засобів.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "44ae9e98-2a2a-4ac0-b40e-34c7626bb3e5",
+        "trafficRuleSectionId": "eae3842c-5c59-47a6-943d-cf1b7c80183c",
+        "position": 1
       }
     ]
   }

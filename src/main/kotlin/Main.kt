@@ -73,7 +73,9 @@ fun main() {
             }
             questionOptionIds.putAll(currentQuestionAnswerOptionIds)
 
-            val hintPositionIds = question.hintList.associate { "${questionIdKey}_${it.position}" to Uuid.parse(it.id) }
+            val originalThemeNumber = if (theme?.order == 33) "33" else themeNumber
+            val originalQuestionIdKey = "${originalThemeNumber}_${question.order}"
+            val hintPositionIds = question.hintList.associate { "${originalQuestionIdKey}_${it.position}" to Uuid.parse(it.id) }
             questionHintIds.putAll(hintPositionIds)
         }
     }
@@ -231,25 +233,25 @@ fun main() {
             content = it.value
         ) }
 
-    themes.forEach { theme ->
-        theme.questions.forEach { question ->
-            questionHintMatchList
-                .find { it.themeOrder == currentTheme?.order }
-                ?.let { questionHint -> }
-        }
-
-    }
+//    themes.forEach { theme ->
+//        theme.questions.forEach { question ->
+//            questionHintMatchList
+//                .find { it.themeOrder == currentTheme?.order }
+//                ?.let { questionHint -> }
+//        }
+//
+//    }
 
     val generatedQuestionData = themes.associate { theme ->
         val themeNumber = theme.order.replace(".", "_")
         val fileName = "questions_theme${themeNumber}.json"
-        val questionHintMatchTheme = questionHintMatchList.find { it.themeOrder == theme.order }?.trafficRuleSectionMap
+        val originalThemeOrder = if (theme.order.startsWith("33.")) "33" else theme.order
+        val questionHintMatchTheme = questionHintMatchList.find { it.themeOrder == originalThemeOrder }?.trafficRuleSectionMap
         val questions = theme.questions.map { question ->
-
             val hintList = questionHintMatchTheme?.get(question.sourceOrder)
                 ?.mapIndexed { index, pdrId ->
                     val position = index.plus(1)
-                    val hintId = questionHintIds["${theme.order}_${question.sourceOrder}_$position"]
+                    val hintId = questionHintIds["${originalThemeOrder}_${question.sourceOrder}_$position"]
                     val trafficRuleSectionId = pdrHintPdrIdToIdMap[pdrId]
                     PopulateQuestionHintModel(
                         id = (hintId ?: Uuid.random()).toString(),
