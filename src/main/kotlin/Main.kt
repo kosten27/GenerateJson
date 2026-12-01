@@ -74,7 +74,7 @@ fun main() {
             questionOptionIds.putAll(currentQuestionAnswerOptionIds)
 
             val originalThemeNumber = if (theme?.order == 33) "33" else themeNumber
-            val originalQuestionIdKey = "${originalThemeNumber}_${question.order}"
+            val originalQuestionIdKey = "${originalThemeNumber}_${question.sourceOrder}"
             val hintPositionIds = question.hintList.associate { "${originalQuestionIdKey}_${it.position}" to Uuid.parse(it.id) }
             questionHintIds.putAll(hintPositionIds)
         }
