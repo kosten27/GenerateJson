@@ -70,6 +70,17 @@ fun main() {
                 paragraphs_33.forEach { paragraph_33 ->
                     val pdr_33_id = Regex("(?m)^(\\d+\\.\\d+\\.\\d+\\s+і\\s+\\d+\\.\\d+\\.\\d+\\s|\\d*\\.?\\d+\\.\\d+\\s(?!-)|\\d+\\.\\d+\\.\\d+-\\d+\\.\\d+\\.\\d+\\s|\\d+(?:\\.\\d+)+(?:,\\s*\\d+(?:\\.\\d+)+)*\\s(?!-))").find(paragraph_33)?.value?.trim()
                     pdr_33_id?.let {
+                        val roadSignPrefix = if (pdr_33_id.startsWith("7.")) {
+                            if (pdr_33_id.contains("-")
+                                || pdr_33_id.contains("і")
+                                || pdr_33_id.contains(",")) "Таблички"
+                            else "Табличка"
+                        } else {
+                            if (pdr_33_id.contains("-")
+                                || pdr_33_id.contains("і")
+                                || pdr_33_id.contains(",")) "Знаки"
+                            else "Знак"
+                        }
                         val pdrIdWithPrefix = "rs_" + pdr_33_id
                             .replace(".", "_")
                             .replace(" ", "")
@@ -88,7 +99,7 @@ fun main() {
                         val pdrHintModel = PopulatedPdrHintModel(
                             id = id,
                             pdrId = pdrIdWithPrefix,
-                            value = pdrHintValue
+                            value = "$roadSignPrefix $pdrHintValue"
                         )
                         pdrHintModelList.add(pdrHintModel)
 
