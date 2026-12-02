@@ -1386,18 +1386,13 @@
     "hintList": [
       {
         "id": "768e3420-e65e-4440-8be2-eb9ea289b687",
-        "trafficRuleSectionId": "7b083882-f71d-44ef-a12b-50b4c17c5096",
+        "trafficRuleSectionId": "cf6a364d-58cc-416b-bfd7-25e23dde54f0",
         "position": 1
       },
       {
         "id": "ad8e66e1-af47-4843-8c4a-1f747038c442",
         "trafficRuleSectionId": "81b534d2-a3a2-4d91-86d4-8772e4cedba9",
         "position": 2
-      },
-      {
-        "id": "20d67fda-dd01-4c07-9aa7-5df15d879f41",
-        "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
-        "position": 3
       }
     ]
   },
