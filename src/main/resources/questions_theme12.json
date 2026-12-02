@@ -1561,8 +1561,13 @@
     "hintList": [
       {
         "id": "f3cf1eb3-3e0b-4136-9520-aeea2c051028",
-        "trafficRuleSectionId": "6167ebf2-6e4d-44de-bce6-0a8376883a65",
+        "trafficRuleSectionId": "28759815-1569-4b53-a4ab-69a128a1f2e1",
         "position": 1
+      },
+      {
+        "id": "e6848fef-342e-4ca9-900f-43a2755ee8ec",
+        "trafficRuleSectionId": "6167ebf2-6e4d-44de-bce6-0a8376883a65",
+        "position": 2
       }
     ]
   }
