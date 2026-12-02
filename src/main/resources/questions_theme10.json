@@ -2152,6 +2152,11 @@
         "id": "577b5087-9c7a-445b-87f4-dc3ca5bb36e7",
         "trafficRuleSectionId": "4acfcfce-7d09-4497-aa16-d54dce4bcb16",
         "position": 1
+      },
+      {
+        "id": "92d2e067-f362-4aee-b817-db49cec21eb1",
+        "trafficRuleSectionId": "e92e98f6-acc4-48b2-9be4-925d7f5ec3bf",
+        "position": 2
       }
     ]
   },
