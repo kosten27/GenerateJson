@@ -20,7 +20,7 @@ fun main() {
 
     val paragraphs = newPdrText
         .trim()
-        .split(Regex("(?m)^(?=\\d*\\.?\\d+\\.\\d+-?\\d*\\.\\s|\\d+\\.\\s\\p{Lu}[\\p{Lu}\\s]+\$)"))
+        .split(Regex("(?m)^(?=\\d*\\.?\\d+\\.\\d+-?\\d*\\.\\s|\\d+\\.\\s[А-ЯІЇЄҐA-Z][А-ЯІЇЄҐA-Z'’\\s]+\$)"))
         .map { it.trim() }
         .filter { it.isNotBlank() }
 
