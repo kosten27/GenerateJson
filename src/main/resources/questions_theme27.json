@@ -460,8 +460,18 @@
     "hintList": [
       {
         "id": "b8a91baf-4b9f-495f-9698-66e845730abd",
-        "trafficRuleSectionId": "b54cd1bc-eb75-4636-8565-6e60480b7106",
+        "trafficRuleSectionId": "806b9cc7-a8e4-414e-86f1-63a93286ffe4",
         "position": 1
+      },
+      {
+        "id": "9eef876c-2548-408f-ace1-7fad83748fe4",
+        "trafficRuleSectionId": "cc6cb318-3537-495e-b371-f6bbcfd2fcf9",
+        "position": 2
+      },
+      {
+        "id": "0823ef57-c324-45af-83ae-6dff7a49a2b6",
+        "trafficRuleSectionId": "b54cd1bc-eb75-4636-8565-6e60480b7106",
+        "position": 3
       }
     ]
   },
