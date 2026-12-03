@@ -72,13 +72,8 @@
     "hintList": [
       {
         "id": "ac0b551a-f953-428d-9dca-00d1148d3a7a",
-        "trafficRuleSectionId": "e92e98f6-acc4-48b2-9be4-925d7f5ec3bf",
-        "position": 1
-      },
-      {
-        "id": "4b3b8acb-dc9d-40d4-84e3-520b5462d979",
         "trafficRuleSectionId": "fc34c9f8-60bb-4def-afac-bd1b12fd1547",
-        "position": 2
+        "position": 1
       }
     ]
   },
@@ -113,13 +108,8 @@
     "hintList": [
       {
         "id": "a9e3ac09-9f7b-45d4-8209-6d1a9c8706c7",
-        "trafficRuleSectionId": "7bb13b30-9e1d-48dc-844a-d35aa91f5e64",
-        "position": 1
-      },
-      {
-        "id": "ba3cc403-9073-49b1-900b-eb9a8f791880",
         "trafficRuleSectionId": "fc34c9f8-60bb-4def-afac-bd1b12fd1547",
-        "position": 2
+        "position": 1
       }
     ]
   },
@@ -277,7 +267,7 @@
       {
         "id": "0928e956-11ae-4751-89b1-b9a2f4dc7ba9",
         "position": 2,
-        "text": "Водій білого автомобіля має перевагу у русі.».",
+        "text": "Водій білого автомобіля має перевагу у русі.",
         "isCorrect": true
       }
     ],

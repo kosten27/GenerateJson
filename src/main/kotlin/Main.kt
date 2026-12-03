@@ -115,7 +115,11 @@ fun main() {
     val matchTheme33 = File("src/main/resources/match_theme_33.txt").readText()
     val parsedMatchTheme33 = parseMatchTheme(matchTheme33)
 
-    val text = File("src/main/resources/pdr.txt").readText()
+    val text = File("src/main/resources/pdr.txt")
+        .readText()
+        .replace("Водій білого автомобіля має перевагу у русі.».", "Водій білого автомобіля має перевагу у русі.")
+    File("src/main/resources/pdr.txt").writeText(text)
+
     text.lines().forEach { line ->
         val trimmed = line.trim()
 

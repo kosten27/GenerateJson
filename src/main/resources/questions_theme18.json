@@ -174,7 +174,7 @@
     "hintList": [
       {
         "id": "c5eb48d3-2ea2-4235-99fb-ec4e6ef57c04",
-        "trafficRuleSectionId": "4d196912-fea2-4705-92e5-c60c59163e30",
+        "trafficRuleSectionId": "c4337b3d-29be-49db-818e-e5d3e7629d6d",
         "position": 1
       }
     ]
@@ -210,7 +210,7 @@
     "hintList": [
       {
         "id": "cba9f48a-8c03-410c-8982-70142fb2f3ed",
-        "trafficRuleSectionId": "a74be3bf-4721-4bcc-b3be-8a060fc4b134",
+        "trafficRuleSectionId": "4d196912-fea2-4705-92e5-c60c59163e30",
         "position": 1
       }
     ]
