@@ -13,6 +13,7 @@ fun main() {
     val newPdrText = pdrText
         .replace(Regex("(?m)^\\s*\\{.*}\\s*\\R?"), "") // Removed lines with {}
         .replace(Regex("\n{2,}"), "\n") // Removed empty lines
+        .replace("  ", " ")
         .replace("“ ", "“")
         .replace("5.88. “", "5.88 “")
         .replace("6.10. “", "6.10 “")
@@ -88,14 +89,41 @@ fun main() {
                             .replace("і", "_and_")
                             .replace(",", "_and_")
                         val id = pdrHintsIds.getOrDefault(pdrIdWithPrefix, Uuid.random().toString())
-                        val firstLineParagraph = paragraph_33.substringBefore('\n').trim()
-                        val pdrHintValue = if (firstLineParagraph.last() == ':')
-                            (firstLineParagraph + "\n" + paragraph_33.substringAfter('\n').substringBefore(".\n"))
+                        val listOfIdsToGetFullParagraph = listOf(
+                            "1.39",
+                            "3.25",
+                            "3.38",
+                            "3.41",
+                            "4.21",
+                            "5.11",
+                            "5.18",
+                            "5.19.1-5.19.3",
+                            "5.42.1-5.42.3",
+                            "5.43",
+                            "5.51",
+                            "5.54",
+                            "5.57",
+                            "5.59",
+                            "5.63",
+                            "5.74",
+                            "7.1.1-7.1.4",
+                            "7.2.1-7.2.7",
+                            "7.3.1-7.3.3",
+                            "7.6.1-7.6.7",
+                            "7.21.1-7.21.5",
+                            "7.26",
+                        )
+                        val shouldGetFirstLine = if (listOfIdsToGetFullParagraph.contains(pdr_33_id)) false
+                        else true
+                        val paragraphValue = if (shouldGetFirstLine) paragraph_33.substringBefore('\n').trim()
+                        else paragraph_33.trim()
+                        val pdrHintValue = if (paragraphValue.last() == ':')
+                            (paragraphValue + "\n" + paragraph_33.substringAfter('\n').substringBefore(".\n"))
                                 .trim()
                                 .let {
                                     if (it.endsWith(".")) it else "$it."
                                 }
-                        else firstLineParagraph
+                        else paragraphValue
                         val pdrHintModel = PopulatedPdrHintModel(
                             id = id,
                             pdrId = pdrIdWithPrefix,

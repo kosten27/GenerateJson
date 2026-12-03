@@ -432,13 +432,8 @@
     "hintList": [
       {
         "id": "6e8c2eff-5f02-4b00-8509-4186af5b98ad",
-        "trafficRuleSectionId": "910302b6-55c4-4157-9d22-27428bc02eda",
+        "trafficRuleSectionId": "b0aecffb-a263-48fd-9f48-acfc4cec29e0",
         "position": 1
-      },
-      {
-        "id": "ebdf0dc6-d1d0-4e4d-8200-bffb481e04ed",
-        "trafficRuleSectionId": "92078a3c-5176-4ab4-bddd-49f8da0ce9f6",
-        "position": 2
       }
     ]
   },
@@ -550,13 +545,8 @@
     "hintList": [
       {
         "id": "aa030e62-db2d-4854-8d5b-5ccd7cddb7be",
-        "trafficRuleSectionId": "910302b6-55c4-4157-9d22-27428bc02eda",
+        "trafficRuleSectionId": "b0aecffb-a263-48fd-9f48-acfc4cec29e0",
         "position": 1
-      },
-      {
-        "id": "7b0dd204-f93e-471b-b147-fa83b152c4e4",
-        "trafficRuleSectionId": "92078a3c-5176-4ab4-bddd-49f8da0ce9f6",
-        "position": 2
       }
     ]
   },
