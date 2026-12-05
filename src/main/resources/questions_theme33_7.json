@@ -326,6 +326,11 @@
         "id": "81060b06-9f33-4ab0-8c9b-421af95ef007",
         "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
         "position": 1
+      },
+      {
+        "id": "6cec947e-3918-4990-a39b-3627c8fa429f",
+        "trafficRuleSectionId": "c6bb22d2-847b-42df-b48f-0cea6f618860",
+        "position": 2
       }
     ]
   },
@@ -368,6 +373,11 @@
         "id": "3d5306d5-1fae-444a-8580-c75106bcb880",
         "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
         "position": 1
+      },
+      {
+        "id": "f92f1c4b-238b-4976-81b5-a0b31a973657",
+        "trafficRuleSectionId": "ed3f398f-d967-4e9f-b25f-f0858b6f5982",
+        "position": 2
       }
     ]
   },
@@ -404,6 +414,11 @@
         "id": "c85b4d9f-7071-4a21-899c-74a8c7d2109a",
         "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
         "position": 1
+      },
+      {
+        "id": "f17a1f24-6897-4aab-82f3-9f73a635a285",
+        "trafficRuleSectionId": "ed3f398f-d967-4e9f-b25f-f0858b6f5982",
+        "position": 2
       }
     ]
   },
@@ -446,6 +461,11 @@
         "id": "54ed5488-f502-4d23-adb4-70cfe6a7eba2",
         "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
         "position": 1
+      },
+      {
+        "id": "d9ac2efb-b037-4702-8f90-b1bca1cd6515",
+        "trafficRuleSectionId": "8c943f00-c248-4764-8aa4-7661fedd75fc",
+        "position": 2
       }
     ]
   },
@@ -494,6 +514,11 @@
         "id": "8d775726-e1f2-4bfc-b765-ebe17dadc721",
         "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
         "position": 1
+      },
+      {
+        "id": "515cac82-e5aa-431c-9e37-f5c70bf1cac9",
+        "trafficRuleSectionId": "ed3f398f-d967-4e9f-b25f-f0858b6f5982",
+        "position": 2
       }
     ]
   },
@@ -542,6 +567,11 @@
         "id": "a6f37e83-c8ea-4c91-a7f2-4c5a1a239f48",
         "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
         "position": 1
+      },
+      {
+        "id": "60aa7d70-fa94-4cd7-905f-804b8262d564",
+        "trafficRuleSectionId": "ed3f398f-d967-4e9f-b25f-f0858b6f5982",
+        "position": 2
       }
     ]
   },

@@ -158,6 +158,16 @@ fun main() {
                                 value = paragraph_33.substringAfter('\n').substringBefore("\n4. Наказові знаки")
                             )
                             pdrHintModelList.add(pdrHintModelGroup3)
+                        } else if (pdrIdWithPrefix == "rs_4_24") { // End of 1. group
+                            val pdrIdGroup4 = "rs_4_details"
+                            val idGroup4 = pdrHintsIds.getOrDefault(pdrIdGroup4, Uuid.random().toString())
+                            val pdrHintModelGroup3 = PopulatedPdrHintModel(
+                                id = idGroup4,
+                                pdrId = pdrIdGroup4,
+                                value = paragraph_33.substringAfter('\n')
+                                    .substringBefore("\n5. Інформаційно-вказівні знаки")
+                            )
+                            pdrHintModelList.add(pdrHintModelGroup3)
                         }
                     }
                 }
