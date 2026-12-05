@@ -399,6 +399,11 @@
         "id": "31b4606f-e2da-42c5-871b-9fea7dc76fe0",
         "trafficRuleSectionId": "90e0c68e-aae2-4f16-ad1f-8d531be351d7",
         "position": 1
+      },
+      {
+        "id": "a3aca2c5-0417-4fc2-a613-cfad375cbadf",
+        "trafficRuleSectionId": "e9fe2ed2-e555-40ef-98ff-423a7ce492c6",
+        "position": 2
       }
     ]
   },
