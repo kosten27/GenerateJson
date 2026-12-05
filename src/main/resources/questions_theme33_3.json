@@ -86,6 +86,11 @@
         "id": "c8e457d4-adc5-43fa-87bc-f7c159e7db6d",
         "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
         "position": 1
+      },
+      {
+        "id": "bd9125b2-db6f-4b38-9449-45848b6a7851",
+        "trafficRuleSectionId": "bea743ef-e605-4b0a-b300-b136f628db67",
+        "position": 2
       }
     ]
   },
@@ -134,6 +139,11 @@
         "id": "c451dea6-b2b8-4854-8099-b7ba3f8c38c3",
         "trafficRuleSectionId": "cef33bc5-9c56-45f1-89ef-321f62f216cb",
         "position": 1
+      },
+      {
+        "id": "fc25a432-1ec1-44d1-a589-a060eff9aeef",
+        "trafficRuleSectionId": "bea743ef-e605-4b0a-b300-b136f628db67",
+        "position": 2
       }
     ]
   },
@@ -170,6 +180,11 @@
         "id": "93e1ab1b-3428-43d3-890c-8959e37993d2",
         "trafficRuleSectionId": "cef33bc5-9c56-45f1-89ef-321f62f216cb",
         "position": 1
+      },
+      {
+        "id": "d81ddc98-294f-49a2-8084-813183347689",
+        "trafficRuleSectionId": "bea743ef-e605-4b0a-b300-b136f628db67",
+        "position": 2
       }
     ]
   },
@@ -295,6 +310,11 @@
         "id": "233aafb3-669e-4121-80b4-1f5eeb14623d",
         "trafficRuleSectionId": "1dfa2af0-9231-4f70-bb33-65ef369d5fa7",
         "position": 2
+      },
+      {
+        "id": "31cb5dce-6afd-41b6-990d-6b127540b892",
+        "trafficRuleSectionId": "bea743ef-e605-4b0a-b300-b136f628db67",
+        "position": 3
       }
     ]
   },
@@ -373,6 +393,11 @@
         "id": "ce5fdc05-d4dd-4735-8b47-8f9bd1bae6ce",
         "trafficRuleSectionId": "b8bcda78-725b-4d86-942a-3c9c8c05d170",
         "position": 1
+      },
+      {
+        "id": "fa95f888-bbcd-4567-aff5-a5d1503b3e9d",
+        "trafficRuleSectionId": "bea743ef-e605-4b0a-b300-b136f628db67",
+        "position": 2
       }
     ]
   },
