@@ -55,6 +55,13 @@
         "text": "Ввімкнути дальнє світло, щоб водій зупинився від засліплення.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "19c9a308-d3f7-433b-afca-8b679bd6f2be",
+        "trafficRuleSectionId": "70e5dc9c-d7e6-4701-a707-d437ca5682ed",
+        "position": 1
+      }
     ]
   },
   {
@@ -170,6 +177,23 @@
         "position": 4,
         "text": "Виконати все, перелічене вище.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "2bd7067b-8d6e-4c56-be18-c823724592c5",
+        "trafficRuleSectionId": "99cca5cc-1337-477a-b87c-76a27e729113",
+        "position": 1
+      },
+      {
+        "id": "3d273946-a506-45d0-8f58-289f477fe799",
+        "trafficRuleSectionId": "3f597d55-6ef8-446c-a089-d3e7beec4827",
+        "position": 2
+      },
+      {
+        "id": "eb08d1f6-6189-4260-8064-3f8fcf721eea",
+        "trafficRuleSectionId": "e1426876-fa56-4ae7-aede-71b2ac255e83",
+        "position": 3
       }
     ]
   },

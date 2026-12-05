@@ -4010,6 +4010,13 @@
         "text": "Дозволено в будь-якому випадку.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "3a2d7152-b560-4e23-8329-3fb3560d6865",
+        "trafficRuleSectionId": "3a484649-0f4e-419a-8e82-420b103e0614",
+        "position": 1
+      }
     ]
   },
   {
@@ -4038,6 +4045,13 @@
         "position": 3,
         "text": "Дозволено в будь-якому випадку.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "101a04f5-9b96-4da3-be0b-25ab07c4b352",
+        "trafficRuleSectionId": "6dce6187-b81d-4b8e-92bb-83af30a4503a",
+        "position": 1
       }
     ]
   },
@@ -4154,6 +4168,13 @@
         "position": 2,
         "text": "Продовжити рух із увімкненим дальнім світлом фар.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "4b6b2a83-8b69-4160-8467-e5fb88372550",
+        "trafficRuleSectionId": "0ac315a2-ade0-4430-97b1-b60bc88a92f7",
+        "position": 1
       }
     ]
   },
@@ -4303,6 +4324,13 @@
         "text": "Ні.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "cbbd2bfe-54ea-4d77-aa98-657d0ae69b5b",
+        "trafficRuleSectionId": "70e5dc9c-d7e6-4701-a707-d437ca5682ed",
+        "position": 1
+      }
     ]
   },
   {
@@ -4325,6 +4353,13 @@
         "position": 2,
         "text": "Ні.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "da729350-84be-4dff-b4e4-87d027b1203d",
+        "trafficRuleSectionId": "3a5f71a2-97d6-4aea-9d08-ae819318fb84",
+        "position": 1
       }
     ]
   },
@@ -4349,6 +4384,13 @@
         "text": "Заборонено.",
         "isCorrect": true
       }
+    ],
+    "hintList": [
+      {
+        "id": "9c1e5f18-8c9e-4ba7-bf9a-01fb4224a0aa",
+        "trafficRuleSectionId": "1a73743d-1d03-433c-a485-836b0d1b424c",
+        "position": 1
+      }
     ]
   },
   {
@@ -4371,6 +4413,13 @@
         "position": 2,
         "text": "Ні, тому, що маєте перевагу в русі.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "0bea49f8-4fae-4b25-a852-17f2f6b102c0",
+        "trafficRuleSectionId": "70e5dc9c-d7e6-4701-a707-d437ca5682ed",
+        "position": 1
       }
     ]
   },
@@ -4471,6 +4520,13 @@
         "position": 4,
         "text": "Світло.",
         "isCorrect": true
+      }
+    ],
+    "hintList": [
+      {
+        "id": "30bb9c50-888c-47c0-b524-25a3094b4e82",
+        "trafficRuleSectionId": "60f0d454-4b78-466c-9140-0ecce60f7550",
+        "position": 1
       }
     ]
   }
