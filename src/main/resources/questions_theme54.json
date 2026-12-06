@@ -124,6 +124,13 @@
         "text": "Всі відповіді вірні.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "ae9b9f0e-bf72-4d6c-b7f6-a3af52a30321",
+        "trafficRuleSectionId": "94d72ca8-8ea1-457b-a553-0d18eb06127d",
+        "position": 1
+      }
     ]
   },
   {
@@ -664,8 +671,13 @@
     "hintList": [
       {
         "id": "8839b747-f4eb-45c5-ae50-30fc00701d55",
-        "trafficRuleSectionId": "16a0215d-c36c-4bda-a811-2e9ae02a1e70",
+        "trafficRuleSectionId": "49aa9c64-f68d-4dce-a407-e2878c2c312b",
         "position": 1
+      },
+      {
+        "id": "b26c69b2-af68-485f-ad78-7192f8a85464",
+        "trafficRuleSectionId": "16a0215d-c36c-4bda-a811-2e9ae02a1e70",
+        "position": 2
       }
     ]
   },
@@ -1028,8 +1040,13 @@
     "hintList": [
       {
         "id": "11f3f9c0-1c96-4365-a911-77277314c637",
-        "trafficRuleSectionId": "16a0215d-c36c-4bda-a811-2e9ae02a1e70",
+        "trafficRuleSectionId": "49aa9c64-f68d-4dce-a407-e2878c2c312b",
         "position": 1
+      },
+      {
+        "id": "5e43da10-c8a3-4db7-ae10-35ae3fa8f684",
+        "trafficRuleSectionId": "16a0215d-c36c-4bda-a811-2e9ae02a1e70",
+        "position": 2
       }
     ]
   },

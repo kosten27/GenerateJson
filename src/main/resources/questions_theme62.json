@@ -325,6 +325,13 @@
         "text": "Обидві відповіді правильні.",
         "isCorrect": false
       }
+    ],
+    "hintList": [
+      {
+        "id": "dcaba015-705a-4cb3-8039-8d3284832db1",
+        "trafficRuleSectionId": "94d72ca8-8ea1-457b-a553-0d18eb06127d",
+        "position": 1
+      }
     ]
   },
   {
@@ -351,6 +358,13 @@
         "position": 3,
         "text": "Обидві відповіді правильні.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "486d6e43-3edf-4d69-9c82-cbc545d8e655",
+        "trafficRuleSectionId": "94d72ca8-8ea1-457b-a553-0d18eb06127d",
+        "position": 1
       }
     ]
   },
@@ -530,6 +544,13 @@
         "position": 4,
         "text": "Всі відповіді вірні.",
         "isCorrect": false
+      }
+    ],
+    "hintList": [
+      {
+        "id": "ef22b578-2b44-40cd-a0a2-6a168cd3610c",
+        "trafficRuleSectionId": "94d72ca8-8ea1-457b-a553-0d18eb06127d",
+        "position": 1
       }
     ]
   }

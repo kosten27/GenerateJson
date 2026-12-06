@@ -456,8 +456,13 @@
     "hintList": [
       {
         "id": "dcdddbc2-d557-421c-a513-9aa2ecdd102a",
-        "trafficRuleSectionId": "0b03696e-bc5b-4ab3-9c6d-7206e3761fa0",
+        "trafficRuleSectionId": "b88fcb70-e44d-4290-8cd2-dab3a784f77f",
         "position": 1
+      },
+      {
+        "id": "d43220c1-0ec0-424a-9b91-cba21852ca14",
+        "trafficRuleSectionId": "0b03696e-bc5b-4ab3-9c6d-7206e3761fa0",
+        "position": 2
       }
     ]
   },
